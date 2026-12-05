@@ -1,4 +1,9 @@
 ﻿<Solution>
+  <Project Path="GameCreator.Runtime.Core.csproj" />
+  <Project Path="GameCreator.Runtime.Dialogue.csproj" />
+  <Project Path="GameCreator.Editor.Core.csproj" />
   <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="GameCreator.Tests.Core.csproj" />
+  <Project Path="GameCreator.Editor.Dialogue.csproj" />
   <Project Path="Assembly-CSharp-Editor.csproj" />
 </Solution>
