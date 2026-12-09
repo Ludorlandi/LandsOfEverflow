@@ -1,4 +1,4 @@
-L'**Avatar** del giocatore ha 3 **Statistiche**:
+Il **Cavaliere** ha 3 **Statistiche**:
 - **Destrezza**
 - **Forza**
 - **Percezione**

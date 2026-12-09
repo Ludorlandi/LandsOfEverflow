@@ -1,7 +1,7 @@
 Le **Quest** hanno le seguenti caratteristiche:
-- Un **Corpo iniziale**: massimo 400 caratteri di lunghezza. Spiega il contenuto della **Quest**. Alcune frasi sono sempre presenti, altre cambiano a seconda delle **Qualità** delle **Statistiche** dell'**Avatar** e dell'anno corrente (vedi [[Clock System]]), dando informazioni diverse a seconda delle varie combinazioni.
+- Un **Corpo iniziale**: massimo 400 caratteri di lunghezza. Spiega il contenuto della **Quest**. Alcune frasi sono sempre presenti, altre cambiano a seconda delle **Qualità** delle **Statistiche** del **Cavaliere** dell'anno corrente (vedi [[Clock System]]), dando informazioni diverse a seconda delle varie combinazioni.
 - 4 **Scelte di dialogo**: coinvolgono una delle **Statistiche** nel determinare il risultato della **Quest**. È sempre presente almeno una **Scelta** per ognuna delle **Statistiche**.
-- Una **Difficoltà**: è un valore che l'**Avatar** deve raggiungere per ottenere **Successo** nella **Quest**. È compresa fra 2 e 13.
+- Una **Difficoltà**: è un valore che il **Cavaliere** deve raggiungere per ottenere **Successo** nella **Quest**. È compresa fra 2 e 13.
 - Un **Corpo finale**: massimo 400 caratteri di lunghezza. Spiega come la **Quest** finisce e cambia a seconda di un **Successo** o di un **Fallimento**.
 
 Una **Quest** si svolge nel seguente modo:
@@ -14,8 +14,8 @@ Una **Quest** si svolge nel seguente modo:
 - Se il player ha ottenuto **Fallimento**, il **Calendario** avanza di 10 anni e riparte dalla **Starting Zone**. Inoltre la **Zona** in cui il player ha **Fallito** viene "flaggata" per il **Corpse Counter**.
 
 Per ogni **Zona** ci sono due versioni della **Quest**:
-- **Regular**: la versione standard della Quest
-- **Alternative**: la versione dopo che la Zona è stata "flaggata" per il Corpse Counter.
+- **Regular**: la versione standard della **Quest**
+- **Alternative**: la versione dopo che la **Zona** è stata "flaggata" per il **Corpse Counter**.
 
 Ci sono delle eccezioni nello svolgimento di alcune **Quest**:
 - Nella **Starting Zone** non c'è una vera e propria **Quest**, c'è solo un **Corpo iniziale** e al player viene subito presentata la scelta riguardo a quale **Zona** esplorare come prossimo passo. Il **Corpo iniziale** della **Quest** nella **Starting Zone** cambia a seconda del valore del  [[Glory System|Surrender Counter]]  e a seconda della combinazione fra [[Glory System|Corpse Counter]] e [[Glory System|Fate Counter]].
