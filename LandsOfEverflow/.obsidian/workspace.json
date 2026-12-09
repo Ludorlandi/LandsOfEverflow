@@ -1,0 +1,251 @@
+{
+  "main": {
+    "id": "d8fb01e44d98a47b",
+    "type": "split",
+    "children": [
+      {
+        "id": "80f500ec260e2d94",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "38417c396c280a60",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Game design template/Features/Features/World Map/Senza nome.canvas",
+                "viewState": {
+                  "x": -51.566066487180315,
+                  "y": 2.909721951120818,
+                  "zoom": -0.3333333333333334
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Senza nome"
+            }
+          }
+        ]
+      },
+      {
+        "id": "621274e090a73eec",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6d88802bb04372ca",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Vista grafo"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "eaeb0ec9f34c5fed",
+    "type": "split",
+    "children": [
+      {
+        "id": "fdc54a604dc41e6d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7d4ea566a2f7dfd2",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Esplora file"
+            }
+          },
+          {
+            "id": "dc481da9fef9543c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Ricerca"
+            }
+          },
+          {
+            "id": "7acdff2e7b9e5efe",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Segnalibri"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "426fe2730020ab82",
+    "type": "split",
+    "children": [
+      {
+        "id": "9b3979532dc399d7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d4b200b94f89d043",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Game design template/Features/Features/World Map/Senza nome.canvas",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": true,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Riferimenti"
+            }
+          },
+          {
+            "id": "707936d0a3c33d8f",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Game design template/Features/Features/World Map/Senza nome.canvas",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Collegamenti in uscita"
+            }
+          },
+          {
+            "id": "c0788976150ffdfe",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etichette"
+            }
+          },
+          {
+            "id": "a04b092c1d742594",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Tutte le proprietà"
+            }
+          },
+          {
+            "id": "21fa917f46b1c45b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Game design template/Features/Features/World Map/Senza nome.canvas",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Struttura"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Apri selettore rapido": false,
+      "graph:Apri vista grafo": false,
+      "canvas:Crea nuova lavagna": false,
+      "daily-notes:Apri nota giornaliera": false,
+      "templates:Inserisci modello": false,
+      "command-palette:Apri riquadro comandi": false,
+      "bases:Crea nuova Base": false
+    }
+  },
+  "active": "38417c396c280a60",
+  "lastOpenFiles": [
+    "Game design template/Features/Features/World Map/World Map.md",
+    "Game design template/Features/Features/World Map/Senza nome.canvas",
+    "Game design template/Features/Features/World Map",
+    "Game design template/Features/Features/Quest System.md",
+    "Game design template/Features/Features/Stat System.md",
+    "Game design template/Features/Feature list.md",
+    "Game design template/Features/Features/Avatar Generator.md",
+    "Game design template.md",
+    "Game design template/Design pillars.md",
+    "Feature template.md",
+    "Using the Obsidian version of this GDD.md",
+    "README.md",
+    "Historical Problem Space Framework.md",
+    "Background Research/Risorse/Links Risorse.md",
+    "Benvenuto.md",
+    "Background Research/notes on art style/Art Style Notes.md",
+    "Background Research/Risorse",
+    "Background Research/References/References.md",
+    "Background Research/Excalidraw/Empty HPSF diagram.md",
+    "Game design template/Feature template.md",
+    "Game design template/Features/Features/Stat Sytem.md",
+    "Game design template/Level summaries/Levels/Level 1.md",
+    "Game design template/Level summaries/Levels/Level 3.md",
+    "Game design template/Level summaries/Levels.md",
+    "Game design template/Level summaries/Levels/Level 2.md",
+    "Game design template/Features/Features",
+    "Game design template/Features",
+    "Game design template/Player motivation and progression/Untitled_drawing_(2).png",
+    "Game design template/Features",
+    "Game design template/Level summaries.md",
+    "Game design template/Game loops.md",
+    "Game design template/Characters/Characters/Achilles.md",
+    "Game design template/Game loops/Untitled_drawing_(1).png",
+    "Game design template/Player motivation and progression",
+    "Game design template/Narrative summary/Level summary.csv",
+    "Game design template/Narrative summary/Level summary",
+    "Game design template/Narrative summary",
+    "Game design template/Level summaries/Levels.csv"
+  ]
+}
