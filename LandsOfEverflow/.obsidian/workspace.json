@@ -11,27 +11,32 @@
             "id": "38417c396c280a60",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "Game design template/Features/Features/World Map/Senza nome.canvas",
-                "viewState": {
-                  "x": -51.566066487180315,
-                  "y": 2.909721951120818,
-                  "zoom": -0.3333333333333334
-                }
+                "file": "Game design template/Player Progression.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Senza nome"
+              "icon": "lucide-file",
+              "title": "Player Progression"
             }
-          }
-        ]
-      },
-      {
-        "id": "621274e090a73eec",
-        "type": "tabs",
-        "children": [
+          },
           {
             "id": "6d88802bb04372ca",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Game design template/Design pillars.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Design pillars"
+            }
+          },
+          {
+            "id": "3231dd1c035ef6ac",
             "type": "leaf",
             "state": {
               "type": "graph",
@@ -40,7 +45,8 @@
               "title": "Vista grafo"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -118,7 +124,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Game design template/Features/Features/World Map/Senza nome.canvas",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -137,7 +142,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Game design template/Features/Features/World Map/Senza nome.canvas",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -180,7 +184,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Game design template/Features/Features/World Map/Senza nome.canvas",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -207,45 +210,47 @@
       "bases:Crea nuova Base": false
     }
   },
-  "active": "38417c396c280a60",
+  "active": "3231dd1c035ef6ac",
   "lastOpenFiles": [
-    "Game design template/Features/Features/World Map/World Map.md",
-    "Game design template/Features/Features/World Map/Senza nome.canvas",
-    "Game design template/Features/Features/World Map",
-    "Game design template/Features/Features/Quest System.md",
-    "Game design template/Features/Features/Stat System.md",
-    "Game design template/Features/Feature list.md",
-    "Game design template/Features/Features/Avatar Generator.md",
-    "Game design template.md",
+    "Game design template/Characters/Characters.md",
     "Game design template/Design pillars.md",
-    "Feature template.md",
-    "Using the Obsidian version of this GDD.md",
-    "README.md",
-    "Historical Problem Space Framework.md",
-    "Background Research/Risorse/Links Risorse.md",
-    "Benvenuto.md",
-    "Background Research/notes on art style/Art Style Notes.md",
+    "Game design template/Narrative summary.md",
+    "Game design template/Player Progression.md",
+    "Game design template.md",
+    "Game design template/Game loops/Progression.canvas",
+    "Game design template/Quests/Quests List.md",
+    "Game design template/Features/Features/Quest System.md",
+    "Game design template/Quests/Quest Starting Zone.md",
+    "Game design template/Quests/Quest Ideas.md",
+    "Game design template/Quests/Quest Final Zone.md",
+    "Game design template/Quests/Quests Action Zone/Quests C/Quest C3.md",
+    "Game design template/Quests/Quests Action Zone/Quests A/Quest A1.md",
+    "Game design template/Quests/Quests Action Zone/Quests A/Quest A2.md",
+    "Game design template/Quests/Quests Action Zone/Quests B/Quest B1.md",
+    "Game design template/Quests/Quests Action Zone/Quests B/Quest B2.md",
+    "Game design template/Quests/Quests Action Zone/Quests B/Quest B3.md",
+    "Game design template/Quests/Quests Action Zone/Quests B/Quest B4.md",
+    "Game design template/Quests/Quests Action Zone/Quests C/Quest C1.md",
+    "Game design template/Quests/Quests Action Zone/Quests C/Quest C2.md",
+    "Game design template/Features/Features/Glory System.md",
+    "Game design template/Features/Feature list.md",
+    "Game design template/Features/Features/Stat System.md",
+    "Game design template/Features/Features/Clock System.md",
+    "Game design template/Features/Features/World Map/World Map.md",
+    "Game design template/Features/Features/World Map/Schema World Map.canvas",
+    "Game design template/Game loops.md",
+    "Game design template/Narrative summary/Level summary.md",
+    "Game design template/Quests/Quests Action Zone/Quests C",
+    "Game design template/Quests/Quests Action Zone/Quests B",
+    "Game design template/Quests/Quests Action Zone/Quests A",
+    "Game design template/Features/Features/Glory System/Senza nome.base",
+    "Game design template/Features/Features/Glory System",
+    "Game design template/Game loops/Untitled_drawing_(1).png",
+    "Game design template/Features/Features/World Map",
     "Background Research/Risorse",
-    "Background Research/References/References.md",
-    "Background Research/Excalidraw/Empty HPSF diagram.md",
-    "Game design template/Feature template.md",
-    "Game design template/Features/Features/Stat Sytem.md",
-    "Game design template/Level summaries/Levels/Level 1.md",
-    "Game design template/Level summaries/Levels/Level 3.md",
-    "Game design template/Level summaries/Levels.md",
-    "Game design template/Level summaries/Levels/Level 2.md",
     "Game design template/Features/Features",
     "Game design template/Features",
     "Game design template/Player motivation and progression/Untitled_drawing_(2).png",
-    "Game design template/Features",
-    "Game design template/Level summaries.md",
-    "Game design template/Game loops.md",
-    "Game design template/Characters/Characters/Achilles.md",
-    "Game design template/Game loops/Untitled_drawing_(1).png",
-    "Game design template/Player motivation and progression",
-    "Game design template/Narrative summary/Level summary.csv",
-    "Game design template/Narrative summary/Level summary",
-    "Game design template/Narrative summary",
-    "Game design template/Level summaries/Levels.csv"
+    "Game design template/Features"
   ]
 }
