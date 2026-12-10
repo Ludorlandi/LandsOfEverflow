@@ -13,38 +13,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Game design template/Features/Features/UI.md",
+                "file": "Game design template/Features/Feature list.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "UI"
+              "title": "Feature list"
             }
-          }
-        ]
-      },
-      {
-        "id": "a192cf167b0d9827",
-        "type": "tabs",
-        "children": [
+          },
           {
             "id": "3231dd1c035ef6ac",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "Game design template/Game loops/Progression.canvas",
-                "viewState": {
-                  "x": -348.37390534839824,
-                  "y": -191.65018508368428,
-                  "zoom": -1.0802945956908394
-                }
+                "file": "Game design template/Quests/Quest Ideas.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Progression"
+              "icon": "lucide-file",
+              "title": "Quest Ideas"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -213,24 +205,25 @@
   },
   "active": "3231dd1c035ef6ac",
   "lastOpenFiles": [
+    "Game design template.md",
+    "Game design template/Features/Features/Quest System.md",
+    "Game design template/Design pillars.md",
     "Game design template/Features/Feature list.md",
     "Game design template/Quests/Quests List.md",
-    "Game design template/Design pillars.md",
-    "Game design template/Narrative summary.md",
+    "Game design template/Quests/Quest Starting Zone.md",
+    "Game design template/Quests/Quest Final Zone.md",
+    "Game design template/Quests/Quest Ideas.md",
     "Game design template/Player Progression.md",
+    "Game design template/Game loops/Progression.canvas",
+    "Game design template/Features/Features/World Map/Schema World Map.canvas",
+    "Game design template/Narrative summary.md",
     "Game design template/Features/Features/UI.md",
     "Game design template/Features/Features/Stat System.md",
     "Game design template/Features/Features/World Map/World Map.md",
-    "Game design template/Features/Features/Quest System.md",
     "Game design template/Features/Features/Glory System.md",
     "Game design template/Features/Features/Avatar Generator.md",
     "Background Research/notes on art style/Art Style Notes.md",
     "Game design template/Characters/Characters.md",
-    "Game design template.md",
-    "Game design template/Game loops/Progression.canvas",
-    "Game design template/Quests/Quest Starting Zone.md",
-    "Game design template/Quests/Quest Ideas.md",
-    "Game design template/Quests/Quest Final Zone.md",
     "Game design template/Quests/Quests Action Zone/Quests C/Quest C3.md",
     "Game design template/Quests/Quests Action Zone/Quests A/Quest A1.md",
     "Game design template/Quests/Quests Action Zone/Quests A/Quest A2.md",
@@ -239,8 +232,6 @@
     "Game design template/Quests/Quests Action Zone/Quests B/Quest B3.md",
     "Game design template/Quests/Quests Action Zone/Quests B/Quest B4.md",
     "Game design template/Quests/Quests Action Zone/Quests C/Quest C1.md",
-    "Game design template/Quests/Quests Action Zone/Quests C/Quest C2.md",
-    "Game design template/Features/Features/World Map/Schema World Map.canvas",
     "Game design template/Quests/Quests Action Zone/Quests C",
     "Game design template/Quests/Quests Action Zone/Quests B",
     "Game design template/Quests/Quests Action Zone/Quests A",

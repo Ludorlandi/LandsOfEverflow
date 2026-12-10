@@ -1,8 +1,8 @@
 Le **Quest** hanno le seguenti caratteristiche:
-- Un **Corpo iniziale**: massimo 400 caratteri di lunghezza. Spiega il contenuto della **Quest**. Alcune frasi sono sempre presenti, altre cambiano a seconda delle **Qualità** delle **Statistiche** del **Cavaliere** dell'anno corrente (vedi [[Clock System]]), dando informazioni diverse a seconda delle varie combinazioni.
+- Un **Corpo iniziale**: massimo 350 caratteri di lunghezza. Spiega il contenuto della **Quest**. Alcune frasi sono sempre presenti, altre cambiano a seconda delle **Qualità** delle **Statistiche** del **Cavaliere** dell'anno corrente (vedi [[Clock System]]), dando informazioni diverse a seconda delle varie combinazioni.
 - 4 **Scelte di dialogo**: coinvolgono una delle **Statistiche** nel determinare il risultato della **Quest**. È sempre presente almeno una **Scelta** per ognuna delle **Statistiche**.
-- Una **Difficoltà**: è un valore che il **Cavaliere** deve raggiungere per ottenere **Successo** nella **Quest**. È compresa fra 2 e 13.
-- Un **Corpo finale**: massimo 400 caratteri di lunghezza. Spiega come la **Quest** finisce e cambia a seconda di un **Successo** o di un **Fallimento**.
+- 4 **Difficoltà**: è un valore che il **Cavaliere** deve raggiungere per ottenere **Successo** nella **Quest**. È compresa fra 2 e 13 e varia a seconda della **Scelta di dialogo**.
+- Un **Corpo finale**: massimo 350 caratteri di lunghezza. Spiega come la **Quest** finisce e cambia a seconda di un **Successo** o di un **Fallimento**.
 
 Una **Quest** si svolge nel seguente modo:
 - Il player legge il **Corpo iniziale**.
