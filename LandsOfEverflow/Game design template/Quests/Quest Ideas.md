@@ -9,3 +9,13 @@ Quest finale. Il drago si trova in una caverna, ma prima di arrivarci ci sono 3 
 - Serie di trappole
 - Scheletri dei morti precedenti che si animano
 - Drago
+# Nebbia magica
+Il cavaliere rischia di addormentarsi per sempre
+# Cimitero
+I fantasmi dei vecchi cavalieri tormentano il player
+# Mercante
+Un mercante pedante con un coltello dietro la schiena
+# Settimo sigillo
+Partita a scacchi con la morte
+# Ponte
+Un altro cavaliere è di guardia a un ponte, ma non ricorda più il perché.
