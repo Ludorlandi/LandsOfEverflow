@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c4be981628d4fcd80364b5052329739, type: 3}
+  m_Name: Stat_Strength
+  m_EditorClassIdentifier: GameCreator.Runtime.Stats::GameCreator.Runtime.Stats.Stat
+  m_ID:
+    m_String: stat-strength-id
+  m_Data:
+    m_Base: 6
+    m_Formula: {fileID: 0}
+  m_Info:
+    m_Name:
+      m_Property:
+        rid: 2333083809101906700
+    m_Acronym:
+      m_Property:
+        rid: 2333083809101906701
+    m_Description:
+      m_Property:
+        rid: 2333083809101906702
+    m_Icon:
+      m_Property:
+        rid: 2333083809101906712
+    m_Color: {r: 1, g: 1, b: 1, a: 1}
+  references:
+    version: 2
+    RefIds:
+    - rid: 2333083809101906700
+      type: {class: GetStringString, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: Strength
+    - rid: 2333083809101906701
+      type: {class: GetStringString, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: STR
+    - rid: 2333083809101906702
+      type: {class: GetStringString, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: Description...
+    - rid: 2333083809101906712
+      type: {class: GetSpriteInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Sprite: {fileID: 21300000, guid: 4ad70b7ca4f17c64fa9c657c06a0dc8c, type: 3}
