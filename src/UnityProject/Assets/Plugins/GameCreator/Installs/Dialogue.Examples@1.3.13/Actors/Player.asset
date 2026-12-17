@@ -23,17 +23,20 @@ MonoBehaviour:
     m_Expressions:
     - rid: 4340017021666459820
   m_Typewriter:
-    m_UseTypewriter: 0
-    m_Frequency: 20
+    m_UseTypewriter: 1
+    m_Frequency: 15
     m_Gibberish:
       m_Property:
-        rid: 4340017021666459832
+        rid: 2333083803249803408
     m_Pitch: {x: 0.9, y: 1.1}
-  m_OverrideSpeechSkin: {fileID: 0}
+  m_OverrideSpeechSkin: {fileID: 11400000, guid: a22421b57c26c49ae8919ffd976181a2, type: 2}
   m_Portrait: 1
   references:
     version: 2
     RefIds:
+    - rid: 2333083803249803408
+      type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
     - rid: 4340017021666459818
       type: {class: GetStringString, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
@@ -63,5 +66,3 @@ MonoBehaviour:
       type: {class: GetSpriteInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
         m_Sprite: {fileID: 21300000, guid: 815444dca9b0c4775b7796f11cba8afe, type: 3}
-    - rid: 4340017021666459832
-      type: {class: GetAudioGibberishDefault, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}

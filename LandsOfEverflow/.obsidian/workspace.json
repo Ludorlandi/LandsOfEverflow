@@ -11,17 +11,14 @@
             "id": "38417c396c280a60",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "Game design template/Features/Features/World Map/Schema World Map.canvas",
-                "viewState": {
-                  "x": -27.5,
-                  "y": -186.5,
-                  "zoom": -0.6326665544903636
-                }
+                "file": "Game design template/Quests/Quest Ideas.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Schema World Map"
+              "icon": "lucide-file",
+              "title": "Quest Ideas"
             }
           },
           {
@@ -207,6 +204,8 @@
   },
   "active": "38417c396c280a60",
   "lastOpenFiles": [
+    "Game design template/Quests/Quests List.md",
+    "Game design template/Features/Features/World Map/Schema World Map.canvas",
     "Game design template/Player Progression.md",
     "Game design template.md",
     "Background Research/Risorse/Links Risorse.md",
@@ -214,11 +213,9 @@
     "Game design template/Quests/Quest Ideas.md",
     "Game design template/Features/Features/Quest System.md",
     "Game design template/Design pillars.md",
-    "Game design template/Quests/Quests List.md",
     "Game design template/Quests/Quest Starting Zone.md",
     "Game design template/Quests/Quest Final Zone.md",
     "Game design template/Game loops/Progression.canvas",
-    "Game design template/Features/Features/World Map/Schema World Map.canvas",
     "Game design template/Narrative summary.md",
     "Game design template/Features/Features/UI.md",
     "Game design template/Features/Features/Stat System.md",
@@ -234,7 +231,6 @@
     "Game design template/Quests/Quests Action Zone/Quests B/Quest B2.md",
     "Game design template/Quests/Quests Action Zone/Quests B/Quest B3.md",
     "Game design template/Quests/Quests Action Zone/Quests B/Quest B4.md",
-    "Game design template/Quests/Quests Action Zone/Quests C/Quest C1.md",
     "Game design template/Quests/Quests Action Zone/Quests C",
     "Game design template/Quests/Quests Action Zone/Quests B",
     "Game design template/Quests/Quests Action Zone/Quests A",

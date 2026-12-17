@@ -9,6 +9,7 @@ Quest finale. Il drago si trova in una caverna, ma prima di arrivarci ci sono 3 
 - Serie di trappole
 - Scheletri dei morti precedenti che si animano
 - Drago
+- Se prendi la spada ti assale un altro cavaliere
 # Nebbia magica
 Il cavaliere rischia di addormentarsi per sempre
 # Cimitero
