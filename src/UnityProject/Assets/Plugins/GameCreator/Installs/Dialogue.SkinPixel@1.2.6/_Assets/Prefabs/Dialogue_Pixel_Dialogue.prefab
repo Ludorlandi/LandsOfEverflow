@@ -35,7 +35,6 @@ RectTransform:
   - {fileID: 7284501508917587189}
   - {fileID: 5894304598806895084}
   m_Father: {fileID: 6803370199602019881}
-  m_RootOrder: -1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
@@ -74,7 +73,6 @@ RectTransform:
   - {fileID: 6803370200850134270}
   - {fileID: 6803370200559426422}
   m_Father: {fileID: 6803370200835928803}
-  m_RootOrder: -1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 1, y: 0.5}
@@ -105,13 +103,13 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1888023400974390626}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 8935122481126567555}
-  m_RootOrder: -1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &4477206841544357445
 MonoBehaviour:
@@ -148,6 +146,7 @@ MonoBehaviour:
           m_Offset: {x: 0, y: 0, z: 0}
     - rid: 5243232819629785216
       type: {class: GetGameObjectPlayer, ns: GameCreator.Runtime.Characters, asm: GameCreator.Runtime.Core}
+      data: 
     - rid: 5243232819629785222
       type: {class: InputButtonKeyboardPress, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
@@ -188,13 +187,13 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2153912772974013656}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 8935122481126567555}
-  m_RootOrder: -1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &8397731059986310530
 MonoBehaviour:
@@ -231,6 +230,7 @@ MonoBehaviour:
           m_Offset: {x: 0, y: 0, z: 0}
     - rid: 5243232819629785216
       type: {class: GetGameObjectPlayer, ns: GameCreator.Runtime.Characters, asm: GameCreator.Runtime.Core}
+      data: 
     - rid: 5243232819629785222
       type: {class: InputButtonKeyboardPress, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
@@ -271,13 +271,13 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3485898526304769792}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 8935122481126567555}
-  m_RootOrder: -1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1347933522497575716
 MonoBehaviour:
@@ -314,6 +314,7 @@ MonoBehaviour:
           m_Offset: {x: 0, y: 0, z: 0}
     - rid: 5243232819629785216
       type: {class: GetGameObjectPlayer, ns: GameCreator.Runtime.Characters, asm: GameCreator.Runtime.Core}
+      data: 
     - rid: 5243232819629785222
       type: {class: InputButtonKeyboardPress, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
@@ -354,13 +355,13 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3795557323646274950}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 8935122481126567555}
-  m_RootOrder: -1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &6057989791525570343
 MonoBehaviour:
@@ -397,6 +398,7 @@ MonoBehaviour:
           m_Offset: {x: 0, y: 0, z: 0}
     - rid: 5243232819629785216
       type: {class: GetGameObjectPlayer, ns: GameCreator.Runtime.Characters, asm: GameCreator.Runtime.Core}
+      data: 
     - rid: 5243232819629785222
       type: {class: InputButtonKeyboardPress, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
@@ -448,7 +450,6 @@ RectTransform:
   m_Children:
   - {fileID: 8616026864345161629}
   m_Father: {fileID: 6803370199406376011}
-  m_RootOrder: -1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
@@ -579,7 +580,6 @@ RectTransform:
   m_Children:
   - {fileID: 6932645353462955615}
   m_Father: {fileID: 6803370199602019881}
-  m_RootOrder: -1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
@@ -598,8 +598,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fbf42b8b1afa400d8f5a523f44a7d232, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_DefaultVertical: 2
-  m_DefaultHorizontal: 1
+  m_DefaultVertical: 0
+  m_DefaultHorizontal: 2
   m_Offset: {x: 0, y: 200}
   m_KeepInParent: 1
   m_AnchorTo: 0
@@ -611,6 +611,7 @@ MonoBehaviour:
     RefIds:
     - rid: 4340017036699108187
       type: {class: GetGameObjectPlayer, ns: GameCreator.Runtime.Characters, asm: GameCreator.Runtime.Core}
+      data: 
 --- !u!1 &5483638572934320525
 GameObject:
   m_ObjectHideFlags: 0
@@ -635,13 +636,13 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5483638572934320525}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 8935122481126567555}
-  m_RootOrder: -1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &3705573970776098109
 MonoBehaviour:
@@ -678,6 +679,7 @@ MonoBehaviour:
           m_Offset: {x: 0, y: 0, z: 0}
     - rid: 5243232819629785216
       type: {class: GetGameObjectPlayer, ns: GameCreator.Runtime.Characters, asm: GameCreator.Runtime.Core}
+      data: 
     - rid: 5243232819629785222
       type: {class: InputButtonKeyboardPress, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
@@ -725,7 +727,6 @@ RectTransform:
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 835662228520910831}
-  m_RootOrder: -1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
@@ -802,7 +803,6 @@ RectTransform:
   m_Children:
   - {fileID: 8450166516100510465}
   m_Father: {fileID: 6803370199602019881}
-  m_RootOrder: -1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
@@ -822,6 +822,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Active: {fileID: 6803370199406376004}
+  m_Selection: 1
   m_ContentChoice: {fileID: 8450166516100510465}
   m_PrefabChoice: {fileID: 988638181297799346, guid: 2b0da25fde649438c83fe0481283fc7a, type: 3}
 --- !u!114 &5844381963091061043
@@ -837,8 +838,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_DefaultVertical: 1
-  m_DefaultHorizontal: 1
-  m_Offset: {x: 100, y: 200}
+  m_DefaultHorizontal: 2
+  m_Offset: {x: 100, y: 0}
   m_KeepInParent: 1
   m_AnchorTo: 1
   m_Anchor:
@@ -849,6 +850,7 @@ MonoBehaviour:
     RefIds:
     - rid: 4340017036699108188
       type: {class: GetGameObjectPlayer, ns: GameCreator.Runtime.Characters, asm: GameCreator.Runtime.Core}
+      data: 
 --- !u!1 &6803370199602019877
 GameObject:
   m_ObjectHideFlags: 0
@@ -889,7 +891,6 @@ RectTransform:
   - {fileID: 6803370200835928803}
   - {fileID: 8935122481126567555}
   m_Father: {fileID: 0}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
@@ -975,7 +976,7 @@ MonoBehaviour:
   m_DefaultSpeech: {fileID: 11400000, guid: a22421b57c26c49ae8919ffd976181a2, type: 2}
 --- !u!95 &6747272553826749875
 Animator:
-  serializedVersion: 5
+  serializedVersion: 7
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -989,6 +990,7 @@ Animator:
   m_ApplyRootMotion: 0
   m_LinearVelocityBlending: 0
   m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
   m_WarningMessage: 
   m_HasTransformHierarchy: 1
   m_AllowConstantClipSamplingOptimization: 1
@@ -1036,7 +1038,6 @@ RectTransform:
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 6803370199602019881}
-  m_RootOrder: -1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
@@ -1110,7 +1111,6 @@ RectTransform:
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 835662228520910831}
-  m_RootOrder: -1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
@@ -1190,7 +1190,6 @@ RectTransform:
   - {fileID: 926681297500428726}
   - {fileID: 835662228520910831}
   m_Father: {fileID: 6803370199602019881}
-  m_RootOrder: -1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
@@ -1312,7 +1311,6 @@ RectTransform:
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 835662228520910831}
-  m_RootOrder: -1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
@@ -1381,13 +1379,13 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8008243809920935465}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 8935122481126567555}
-  m_RootOrder: -1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &7396566602375790449
 MonoBehaviour:
@@ -1424,6 +1422,7 @@ MonoBehaviour:
           m_Offset: {x: 0, y: 0, z: 0}
     - rid: 5243232819629785216
       type: {class: GetGameObjectPlayer, ns: GameCreator.Runtime.Characters, asm: GameCreator.Runtime.Core}
+      data: 
     - rid: 5243232819629785222
       type: {class: InputButtonKeyboardPress, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
@@ -1471,7 +1470,6 @@ RectTransform:
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 6803370200835928803}
-  m_RootOrder: -1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
@@ -1526,27 +1524,27 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1343406261824978537, guid: 8c567075afcd14edfbec1b8332f90bd7, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1343406261824978537, guid: 8c567075afcd14edfbec1b8332f90bd7, type: 3}
       propertyPath: m_AnchorMin.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1343406261824978537, guid: 8c567075afcd14edfbec1b8332f90bd7, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 0
+      value: 540
       objectReference: {fileID: 0}
     - target: {fileID: 1343406261824978537, guid: 8c567075afcd14edfbec1b8332f90bd7, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 0
+      value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 1343406261824978537, guid: 8c567075afcd14edfbec1b8332f90bd7, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0
+      value: 300
       objectReference: {fileID: 0}
     - target: {fileID: 1343406261824978537, guid: 8c567075afcd14edfbec1b8332f90bd7, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 0
+      value: -45
       objectReference: {fileID: 0}
     - target: {fileID: 6518684161526259054, guid: 8c567075afcd14edfbec1b8332f90bd7, type: 3}
       propertyPath: m_AnchorMax.y
@@ -1659,6 +1657,10 @@ PrefabInstance:
     - target: {fileID: 7763762668613323443, guid: 8c567075afcd14edfbec1b8332f90bd7, type: 3}
       propertyPath: m_Name
       value: Dialogue_Pixel_Speech
+      objectReference: {fileID: 0}
+    - target: {fileID: 8554479133868319438, guid: 8c567075afcd14edfbec1b8332f90bd7, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
