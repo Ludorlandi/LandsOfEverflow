@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Game design template/Quests/Quest Ideas.md",
+                "file": "Game design template/Features/Features/Quest System.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Quest Ideas"
+              "title": "Quest System"
             }
           },
           {
@@ -204,24 +204,24 @@
   },
   "active": "38417c396c280a60",
   "lastOpenFiles": [
+    "Game design template/Features/Features/Stat System.md",
+    "Game design template/Features/Features/Quest System.md",
+    "Game design template/Features/Features/Avatar Generator.md",
+    "Game design template/Quests/Quest Ideas.md",
     "Game design template/Quests/Quests List.md",
     "Game design template/Features/Features/World Map/Schema World Map.canvas",
     "Game design template/Player Progression.md",
     "Game design template.md",
     "Background Research/Risorse/Links Risorse.md",
     "Game design template/Features/Feature list.md",
-    "Game design template/Quests/Quest Ideas.md",
-    "Game design template/Features/Features/Quest System.md",
     "Game design template/Design pillars.md",
     "Game design template/Quests/Quest Starting Zone.md",
     "Game design template/Quests/Quest Final Zone.md",
     "Game design template/Game loops/Progression.canvas",
     "Game design template/Narrative summary.md",
     "Game design template/Features/Features/UI.md",
-    "Game design template/Features/Features/Stat System.md",
     "Game design template/Features/Features/World Map/World Map.md",
     "Game design template/Features/Features/Glory System.md",
-    "Game design template/Features/Features/Avatar Generator.md",
     "Background Research/notes on art style/Art Style Notes.md",
     "Game design template/Characters/Characters.md",
     "Game design template/Quests/Quests Action Zone/Quests C/Quest C3.md",

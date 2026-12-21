@@ -22,4 +22,6 @@ MonoBehaviour:
       data:
         m_Variables:
           m_NameVariables: []
-          m_ListVariables: []
+          m_ListVariables:
+          - {fileID: 11400000, guid: b00641f409a744b4b80487d4d0cd4356, type: 2}
+          - {fileID: 11400000, guid: 0f30bcb2f7718a4499190bb4e471c9ea, type: 2}
