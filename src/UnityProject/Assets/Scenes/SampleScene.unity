@@ -2432,7 +2432,7 @@ GameObject:
   - component: {fileID: 1000888724}
   - component: {fileID: 1000888723}
   m_Layer: 0
-  m_Name: TxtNome
+  m_Name: NomeCavaliere
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
