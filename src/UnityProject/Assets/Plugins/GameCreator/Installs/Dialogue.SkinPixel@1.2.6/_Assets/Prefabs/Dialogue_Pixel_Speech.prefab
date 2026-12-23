@@ -767,7 +767,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Active: {fileID: 7763762668613323443}
-  m_ActiveActor: {fileID: 8554479133868319438}
+  m_ActiveActor: {fileID: 0}
   m_ActorName:
     m_Type: 0
     m_Text: {fileID: 7763762668418715969}
@@ -927,7 +927,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1343406261824978537
 RectTransform:
   m_ObjectHideFlags: 0
