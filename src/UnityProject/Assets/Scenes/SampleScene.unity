@@ -146,12 +146,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 236728149}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.322, y: 0.9, z: -0.468}
-  m_LocalScale: {x: 0.06683331, y: 0.06683331, z: 0.06683331}
+  m_LocalRotation: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+  m_LocalPosition: {x: -0.47483566, y: 0.9131448, z: -0.38185003}
+  m_LocalScale: {x: 0.07925567, y: 0.06780944, z: 0.06780944}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1768884856}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!65 &236728151
 BoxCollider:
@@ -641,7 +641,7 @@ MonoBehaviour:
     - rid: 2333083901141451165
       type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
-        m_GameObject: {fileID: 1379777304}
+        m_GameObject: {fileID: 1163932466}
     - rid: 2333083901141451166
       type: {class: GetBoolValue, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
@@ -688,7 +688,7 @@ MonoBehaviour:
             rid: 2333083905851916425
         m_Save:
           m_Property:
-            rid: 2333083905851916426
+            rid: 2333083929135284253
     - rid: 2333083905851916422
       type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
@@ -700,9 +700,6 @@ MonoBehaviour:
     - rid: 2333083905851916425
       type: {class: GetGameObjectNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data: 
-    - rid: 2333083905851916426
-      type: {class: SetGameObjectNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data: 
     - rid: 2333083905851916427
       type: {class: GetPositionGameObject, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
@@ -713,6 +710,16 @@ MonoBehaviour:
       type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
         m_GameObject: {fileID: 236728149}
+    - rid: 2333083929135284253
+      type: {class: SetGameObjectGlobalName, ns: GameCreator.Runtime.Variables, asm: GameCreator.Runtime.Core}
+      data:
+        m_Variable:
+          m_TypeID:
+            m_String: game-object
+          m_Variable: {fileID: 11400000, guid: 2da3cb17976e92f46a98b721b90aa3a9, type: 2}
+          m_Name:
+            m_String: CurrentKnight
+            m_ID: -1627556885
 --- !u!4 &392837251
 Transform:
   m_ObjectHideFlags: 0
@@ -726,6 +733,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 1163932467}
   - {fileID: 1379777306}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -1738,6 +1746,523 @@ MonoBehaviour:
       type: {class: GetStringString, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
         m_Value: Player
+--- !u!1 &1163932466
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1163932467}
+  - component: {fileID: 1163932469}
+  - component: {fileID: 1163932468}
+  m_Layer: 0
+  m_Name: Dialogue Starting Zone
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &1163932467
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1163932466}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 392837251}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1163932468
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1163932466}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ecd922218e245e2b85d51f9f08338c2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: GameCreator.Runtime.Core::GameCreator.Runtime.VisualScripting.Trigger
+  m_Instructions:
+    m_Instructions:
+    - rid: 2333083803249803377
+  m_TriggerEvent:
+    rid: 2333083803249803376
+  references:
+    version: 2
+    RefIds:
+    - rid: 2333083803249803376
+      type: {class: EventOnStart, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333083803249803377
+      type: {class: InstructionDialoguePlay, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Dialogue:
+          m_Property:
+            rid: 2333083803249803378
+        m_WaitToFinish: 1
+    - rid: 2333083803249803378
+      type: {class: GetGameObjectDialogue, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_Dialogue: {fileID: 1163932469}
+--- !u!114 &1163932469
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1163932466}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9e13db811fe749f7b51daab86a204e6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: GameCreator.Runtime.Dialogue::GameCreator.Runtime.Dialogue.Dialogue
+  m_Story:
+    m_Content:
+      rid: 2333083803249803267
+    m_Visits:
+      m_Nodes:
+        m_Values: 
+      m_Tags:
+        m_Values: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2333083803249803267
+      type: {class: Content, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_Dirty: 57152
+        m_Data:
+          m_Keys: 498bccf897960effdb9ce65d
+          m_Values:
+          - m_Id: -120812727
+            m_Value:
+              rid: 2333083803249803268
+          - m_Id: -15821161
+            m_Value:
+              rid: 2333083803249803388
+          - m_Id: 1575394523
+            m_Value:
+              rid: 2333083803249803394
+        m_Nodes:
+          m_Keys: 498bccf897960effdb9ce65d
+          m_Values:
+          - m_Id: -120812727
+            m_Parent: -1
+            m_Children: 97960effdb9ce65d
+          - m_Id: -15821161
+            m_Parent: -120812727
+            m_Children: 
+          - m_Id: 1575394523
+            m_Parent: -120812727
+            m_Children: 
+        m_Roots: 498bccf8
+        m_Roles:
+        - m_Actor: {fileID: 11400000, guid: 44fbb2ff400014d33a4e050b60130097, type: 2}
+          m_Target:
+            m_Property:
+              rid: 2333083803249803405
+        m_DialogueSkin: {fileID: 11400000, guid: 71839b7aca51c4929af433d53c28ca70, type: 2}
+        m_Time:
+          m_UpdateTime: 1
+    - rid: 2333083803249803268
+      type: {class: Node, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_NodeType:
+          rid: 2333083803249803386
+        m_Conditions:
+          m_Conditions:
+            m_Conditions: []
+        m_Text:
+          m_Text:
+            m_Property:
+              rid: 2333083803249803270
+          m_Values: []
+        m_Audio:
+          m_Property:
+            rid: 2333083803249803271
+        m_Acting:
+          m_Portrait: 3
+          m_Actor: {fileID: 11400000, guid: 44fbb2ff400014d33a4e050b60130097, type: 2}
+          m_Expression: 0
+        m_Animation: {fileID: 0}
+        m_AnimationData:
+          m_AvatarMask: {fileID: 0}
+          m_BlendMode: 0
+          m_Delay: 0
+          m_Speed: 1
+          m_UseRootMotion: 0
+          m_TransitionIn: 0.1
+          m_TransitionOut: 0.1
+        m_Sequence:
+          m_Tracks:
+          - rid: 2333083803249803272
+        m_OnStart:
+          m_Instructions:
+            m_Instructions: []
+        m_OnFinish:
+          m_Instructions:
+            m_Instructions: []
+        m_Duration: 0
+        m_Timeout:
+          m_Property:
+            rid: 2333083803249803273
+        m_Tag:
+          m_String: Start
+        m_Jump:
+          m_Jump: 0
+          m_JumpTo:
+            m_String: 
+    - rid: 2333083803249803270
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: Sei nella zona iniziale.
+    - rid: 2333083803249803271
+      type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333083803249803272
+      type: {class: TrackDefault, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Clips: []
+    - rid: 2333083803249803273
+      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: 3
+    - rid: 2333083803249803386
+      type: {class: NodeTypeChoice, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Options: 1
+        m_HideUnavailable: 0
+        m_HideVisited: 0
+        m_SkipChoice: 0
+        m_ShuffleChoices: 1
+        m_TimedChoice:
+          m_TimedChoice: 0
+          m_Duration:
+            m_Property:
+              rid: 2333083803249803387
+          m_Timeout: 0
+    - rid: 2333083803249803387
+      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: 10
+    - rid: 2333083803249803388
+      type: {class: Node, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_NodeType:
+          rid: 2333083803249803389
+        m_Conditions:
+          m_Conditions:
+            m_Conditions: []
+        m_Text:
+          m_Text:
+            m_Property:
+              rid: 2333083803249803390
+          m_Values: []
+        m_Audio:
+          m_Property:
+            rid: 2333083803249803391
+        m_Acting:
+          m_Portrait: 3
+          m_Actor: {fileID: 11400000, guid: 44fbb2ff400014d33a4e050b60130097, type: 2}
+          m_Expression: 0
+        m_Animation: {fileID: 0}
+        m_AnimationData:
+          m_AvatarMask: {fileID: 0}
+          m_BlendMode: 0
+          m_Delay: 0
+          m_Speed: 1
+          m_UseRootMotion: 0
+          m_TransitionIn: 0.1
+          m_TransitionOut: 0.1
+        m_Sequence:
+          m_Tracks:
+          - rid: 2333083803249803392
+        m_OnStart:
+          m_Instructions:
+            m_Instructions: []
+        m_OnFinish:
+          m_Instructions:
+            m_Instructions:
+            - rid: 2333083803249803512
+            - rid: 2333083929135284272
+            - rid: 2333083929135284275
+        m_Duration: 0
+        m_Timeout:
+          m_Property:
+            rid: 2333083803249803393
+        m_Tag:
+          m_String: 
+        m_Jump:
+          m_Jump: 1
+          m_JumpTo:
+            m_String: A1
+    - rid: 2333083803249803389
+      type: {class: NodeTypeText, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Options: 0
+    - rid: 2333083803249803390
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: Vai ad A1.
+    - rid: 2333083803249803391
+      type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333083803249803392
+      type: {class: TrackDefault, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Clips: []
+    - rid: 2333083803249803393
+      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: 3
+    - rid: 2333083803249803394
+      type: {class: Node, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_NodeType:
+          rid: 2333083803249803395
+        m_Conditions:
+          m_Conditions:
+            m_Conditions: []
+        m_Text:
+          m_Text:
+            m_Property:
+              rid: 2333083803249803396
+          m_Values: []
+        m_Audio:
+          m_Property:
+            rid: 2333083803249803397
+        m_Acting:
+          m_Portrait: 3
+          m_Actor: {fileID: 11400000, guid: 44fbb2ff400014d33a4e050b60130097, type: 2}
+          m_Expression: 0
+        m_Animation: {fileID: 0}
+        m_AnimationData:
+          m_AvatarMask: {fileID: 0}
+          m_BlendMode: 0
+          m_Delay: 0
+          m_Speed: 1
+          m_UseRootMotion: 0
+          m_TransitionIn: 0.1
+          m_TransitionOut: 0.1
+        m_Sequence:
+          m_Tracks:
+          - rid: 2333083803249803398
+        m_OnStart:
+          m_Instructions:
+            m_Instructions: []
+        m_OnFinish:
+          m_Instructions:
+            m_Instructions:
+            - rid: 2333083905851916436
+            - rid: 2333083929135284269
+            - rid: 2333083929135284278
+        m_Duration: 0
+        m_Timeout:
+          m_Property:
+            rid: 2333083803249803399
+        m_Tag:
+          m_String: 
+        m_Jump:
+          m_Jump: 1
+          m_JumpTo:
+            m_String: A2
+    - rid: 2333083803249803395
+      type: {class: NodeTypeText, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Options: 0
+    - rid: 2333083803249803396
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: Vai ad A2.
+    - rid: 2333083803249803397
+      type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333083803249803398
+      type: {class: TrackDefault, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Clips: []
+    - rid: 2333083803249803399
+      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: 3
+    - rid: 2333083803249803405
+      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_GameObject: {fileID: 0}
+    - rid: 2333083803249803512
+      type: {class: InstructionTransformChangePosition, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Transform:
+          m_Property:
+            rid: 2333083905851916461
+        m_Space: 0
+        m_Position:
+          m_Operation: 0
+          m_Value:
+            m_Property:
+              rid: 2333083803249803515
+        m_Transition:
+          m_Duration: 2
+          m_Easing: 3
+          m_Time: 0
+          m_WaitToComplete: 1
+    - rid: 2333083803249803515
+      type: {class: GetPositionGameObject, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_GameObject:
+          m_Property:
+            rid: 2333083803249803516
+    - rid: 2333083803249803516
+      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_GameObject: {fileID: 1070207346}
+    - rid: 2333083905851916436
+      type: {class: InstructionTransformChangePosition, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Transform:
+          m_Property:
+            rid: 2333083905851916463
+        m_Space: 0
+        m_Position:
+          m_Operation: 0
+          m_Value:
+            m_Property:
+              rid: 2333083905851916438
+        m_Transition:
+          m_Duration: 2
+          m_Easing: 3
+          m_Time: 0
+          m_WaitToComplete: 1
+    - rid: 2333083905851916438
+      type: {class: GetPositionGameObject, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_GameObject:
+          m_Property:
+            rid: 2333083905851916439
+    - rid: 2333083905851916439
+      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_GameObject: {fileID: 950490179}
+    - rid: 2333083905851916461
+      type: {class: GetGameObjectByTag, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Tag:
+          m_Property:
+            rid: 2333083905851916462
+    - rid: 2333083905851916462
+      type: {class: GetStringString, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: Player
+    - rid: 2333083905851916463
+      type: {class: GetGameObjectByTag, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Tag:
+          m_Property:
+            rid: 2333083905851916464
+    - rid: 2333083905851916464
+      type: {class: GetStringString, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: Player
+    - rid: 2333083929135284269
+      type: {class: InstructionGameObjectSetActive, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_GameObject:
+          m_Property:
+            rid: 2333083929135284270
+        m_Active:
+          m_Property:
+            rid: 2333083929135284271
+    - rid: 2333083929135284270
+      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_GameObject: {fileID: 1379777304}
+    - rid: 2333083929135284271
+      type: {class: GetBoolValue, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: 1
+    - rid: 2333083929135284272
+      type: {class: InstructionGameObjectSetActive, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_GameObject:
+          m_Property:
+            rid: 2333083929135284273
+        m_Active:
+          m_Property:
+            rid: 2333083929135284274
+    - rid: 2333083929135284273
+      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_GameObject: {fileID: 1379777304}
+    - rid: 2333083929135284274
+      type: {class: GetBoolValue, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: 1
+    - rid: 2333083929135284275
+      type: {class: InstructionGameObjectSetActive, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_GameObject:
+          m_Property:
+            rid: 2333083929135284276
+        m_Active:
+          m_Property:
+            rid: 2333083929135284277
+    - rid: 2333083929135284276
+      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_GameObject: {fileID: 1163932466}
+    - rid: 2333083929135284277
+      type: {class: GetBoolValue, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: 0
+    - rid: 2333083929135284278
+      type: {class: InstructionGameObjectSetActive, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_GameObject:
+          m_Property:
+            rid: 2333083929135284279
+        m_Active:
+          m_Property:
+            rid: 2333083929135284280
+    - rid: 2333083929135284279
+      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_GameObject: {fileID: 1163932466}
+    - rid: 2333083929135284280
+      type: {class: GetBoolValue, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: 0
 --- !u!1001 &1164757531
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1828,7 +2353,7 @@ GameObject:
   - component: {fileID: 1379777305}
   - component: {fileID: 1379777307}
   m_Layer: 0
-  m_Name: Dialogue
+  m_Name: Dialogue A
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1860,44 +2385,26 @@ MonoBehaviour:
     - rid: 2333083803249803267
       type: {class: Content, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
       data:
-        m_Dirty: 48061
+        m_Dirty: 10152
         m_Data:
-          m_Keys: 498bccf8482e481ebb61cc1997960effdb9ce65d
+          m_Keys: 482e481ebb61cc19
           m_Values:
-          - m_Id: -120812727
-            m_Value:
-              rid: 2333083803249803268
           - m_Id: 508046920
             m_Value:
               rid: 2333083803249803294
           - m_Id: 432824763
             m_Value:
               rid: 2333083803249803306
-          - m_Id: -15821161
-            m_Value:
-              rid: 2333083803249803388
-          - m_Id: 1575394523
-            m_Value:
-              rid: 2333083803249803394
         m_Nodes:
-          m_Keys: 498bccf8482e481ebb61cc1997960effdb9ce65d
+          m_Keys: 482e481ebb61cc19
           m_Values:
-          - m_Id: -120812727
-            m_Parent: -1
-            m_Children: 97960effdb9ce65d
           - m_Id: 508046920
             m_Parent: -1
             m_Children: 
           - m_Id: 432824763
             m_Parent: -1
             m_Children: 
-          - m_Id: -15821161
-            m_Parent: -120812727
-            m_Children: 
-          - m_Id: 1575394523
-            m_Parent: -120812727
-            m_Children: 
-        m_Roots: 498bccf8482e481ebb61cc19
+        m_Roots: 482e481ebb61cc19
         m_Roles:
         - m_Actor: {fileID: 11400000, guid: 44fbb2ff400014d33a4e050b60130097, type: 2}
           m_Target:
@@ -1906,70 +2413,6 @@ MonoBehaviour:
         m_DialogueSkin: {fileID: 11400000, guid: 71839b7aca51c4929af433d53c28ca70, type: 2}
         m_Time:
           m_UpdateTime: 1
-    - rid: 2333083803249803268
-      type: {class: Node, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
-      data:
-        m_NodeType:
-          rid: 2333083803249803386
-        m_Conditions:
-          m_Conditions:
-            m_Conditions: []
-        m_Text:
-          m_Text:
-            m_Property:
-              rid: 2333083803249803270
-          m_Values: []
-        m_Audio:
-          m_Property:
-            rid: 2333083803249803271
-        m_Acting:
-          m_Portrait: 3
-          m_Actor: {fileID: 11400000, guid: 44fbb2ff400014d33a4e050b60130097, type: 2}
-          m_Expression: 0
-        m_Animation: {fileID: 0}
-        m_AnimationData:
-          m_AvatarMask: {fileID: 0}
-          m_BlendMode: 0
-          m_Delay: 0
-          m_Speed: 1
-          m_UseRootMotion: 0
-          m_TransitionIn: 0.1
-          m_TransitionOut: 0.1
-        m_Sequence:
-          m_Tracks:
-          - rid: 2333083803249803272
-        m_OnStart:
-          m_Instructions:
-            m_Instructions: []
-        m_OnFinish:
-          m_Instructions:
-            m_Instructions: []
-        m_Duration: 0
-        m_Timeout:
-          m_Property:
-            rid: 2333083803249803273
-        m_Tag:
-          m_String: Start
-        m_Jump:
-          m_Jump: 0
-          m_JumpTo:
-            m_String: 
-    - rid: 2333083803249803270
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: Sei nella zona iniziale.
-    - rid: 2333083803249803271
-      type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data: 
-    - rid: 2333083803249803272
-      type: {class: TrackDefault, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
-      data:
-        m_Clips: []
-    - rid: 2333083803249803273
-      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Value: 3
     - rid: 2333083803249803294
       type: {class: Node, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
       data:
@@ -2112,250 +2555,10 @@ MonoBehaviour:
       type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
         m_Value: 3
-    - rid: 2333083803249803386
-      type: {class: NodeTypeChoice, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
-      data:
-        m_Breakpoint: 0
-        m_IsEnabled: 1
-        m_Options: 1
-        m_HideUnavailable: 0
-        m_HideVisited: 0
-        m_SkipChoice: 0
-        m_ShuffleChoices: 1
-        m_TimedChoice:
-          m_TimedChoice: 0
-          m_Duration:
-            m_Property:
-              rid: 2333083803249803387
-          m_Timeout: 0
-    - rid: 2333083803249803387
-      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Value: 10
-    - rid: 2333083803249803388
-      type: {class: Node, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
-      data:
-        m_NodeType:
-          rid: 2333083803249803389
-        m_Conditions:
-          m_Conditions:
-            m_Conditions: []
-        m_Text:
-          m_Text:
-            m_Property:
-              rid: 2333083803249803390
-          m_Values: []
-        m_Audio:
-          m_Property:
-            rid: 2333083803249803391
-        m_Acting:
-          m_Portrait: 3
-          m_Actor: {fileID: 11400000, guid: 44fbb2ff400014d33a4e050b60130097, type: 2}
-          m_Expression: 0
-        m_Animation: {fileID: 0}
-        m_AnimationData:
-          m_AvatarMask: {fileID: 0}
-          m_BlendMode: 0
-          m_Delay: 0
-          m_Speed: 1
-          m_UseRootMotion: 0
-          m_TransitionIn: 0.1
-          m_TransitionOut: 0.1
-        m_Sequence:
-          m_Tracks:
-          - rid: 2333083803249803392
-        m_OnStart:
-          m_Instructions:
-            m_Instructions: []
-        m_OnFinish:
-          m_Instructions:
-            m_Instructions:
-            - rid: 2333083803249803512
-        m_Duration: 0
-        m_Timeout:
-          m_Property:
-            rid: 2333083803249803393
-        m_Tag:
-          m_String: 
-        m_Jump:
-          m_Jump: 2
-          m_JumpTo:
-            m_String: A1
-    - rid: 2333083803249803389
-      type: {class: NodeTypeText, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
-      data:
-        m_Breakpoint: 0
-        m_IsEnabled: 1
-        m_Options: 0
-    - rid: 2333083803249803390
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: Vai ad A1.
-    - rid: 2333083803249803391
-      type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data: 
-    - rid: 2333083803249803392
-      type: {class: TrackDefault, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
-      data:
-        m_Clips: []
-    - rid: 2333083803249803393
-      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Value: 3
-    - rid: 2333083803249803394
-      type: {class: Node, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
-      data:
-        m_NodeType:
-          rid: 2333083803249803395
-        m_Conditions:
-          m_Conditions:
-            m_Conditions: []
-        m_Text:
-          m_Text:
-            m_Property:
-              rid: 2333083803249803396
-          m_Values: []
-        m_Audio:
-          m_Property:
-            rid: 2333083803249803397
-        m_Acting:
-          m_Portrait: 3
-          m_Actor: {fileID: 11400000, guid: 44fbb2ff400014d33a4e050b60130097, type: 2}
-          m_Expression: 0
-        m_Animation: {fileID: 0}
-        m_AnimationData:
-          m_AvatarMask: {fileID: 0}
-          m_BlendMode: 0
-          m_Delay: 0
-          m_Speed: 1
-          m_UseRootMotion: 0
-          m_TransitionIn: 0.1
-          m_TransitionOut: 0.1
-        m_Sequence:
-          m_Tracks:
-          - rid: 2333083803249803398
-        m_OnStart:
-          m_Instructions:
-            m_Instructions: []
-        m_OnFinish:
-          m_Instructions:
-            m_Instructions:
-            - rid: 2333083905851916436
-        m_Duration: 0
-        m_Timeout:
-          m_Property:
-            rid: 2333083803249803399
-        m_Tag:
-          m_String: 
-        m_Jump:
-          m_Jump: 2
-          m_JumpTo:
-            m_String: A2
-    - rid: 2333083803249803395
-      type: {class: NodeTypeText, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
-      data:
-        m_Breakpoint: 0
-        m_IsEnabled: 1
-        m_Options: 0
-    - rid: 2333083803249803396
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: Vai ad A2.
-    - rid: 2333083803249803397
-      type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data: 
-    - rid: 2333083803249803398
-      type: {class: TrackDefault, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
-      data:
-        m_Clips: []
-    - rid: 2333083803249803399
-      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Value: 3
     - rid: 2333083803249803405
       type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
         m_GameObject: {fileID: 0}
-    - rid: 2333083803249803512
-      type: {class: InstructionTransformChangePosition, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
-      data:
-        m_Breakpoint: 0
-        m_IsEnabled: 1
-        m_Transform:
-          m_Property:
-            rid: 2333083905851916461
-        m_Space: 0
-        m_Position:
-          m_Operation: 0
-          m_Value:
-            m_Property:
-              rid: 2333083803249803515
-        m_Transition:
-          m_Duration: 2
-          m_Easing: 3
-          m_Time: 0
-          m_WaitToComplete: 1
-    - rid: 2333083803249803515
-      type: {class: GetPositionGameObject, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_GameObject:
-          m_Property:
-            rid: 2333083803249803516
-    - rid: 2333083803249803516
-      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_GameObject: {fileID: 1070207346}
-    - rid: 2333083905851916436
-      type: {class: InstructionTransformChangePosition, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
-      data:
-        m_Breakpoint: 0
-        m_IsEnabled: 1
-        m_Transform:
-          m_Property:
-            rid: 2333083905851916463
-        m_Space: 0
-        m_Position:
-          m_Operation: 0
-          m_Value:
-            m_Property:
-              rid: 2333083905851916438
-        m_Transition:
-          m_Duration: 2
-          m_Easing: 3
-          m_Time: 0
-          m_WaitToComplete: 1
-    - rid: 2333083905851916438
-      type: {class: GetPositionGameObject, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_GameObject:
-          m_Property:
-            rid: 2333083905851916439
-    - rid: 2333083905851916439
-      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_GameObject: {fileID: 950490179}
-    - rid: 2333083905851916461
-      type: {class: GetGameObjectByTag, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Tag:
-          m_Property:
-            rid: 2333083905851916462
-    - rid: 2333083905851916462
-      type: {class: GetStringString, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Value: Player
-    - rid: 2333083905851916463
-      type: {class: GetGameObjectByTag, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Tag:
-          m_Property:
-            rid: 2333083905851916464
-    - rid: 2333083905851916464
-      type: {class: GetStringString, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Value: Player
     - rid: 2333083905851916527
       type: {class: ConditionMathCompareBooleans, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
       data:
@@ -2604,7 +2807,6 @@ Transform:
   - {fileID: 345572441}
   - {fileID: 441594323}
   - {fileID: 862993314}
-  - {fileID: 236728150}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1894505511
@@ -2817,4 +3019,5 @@ SceneRoots:
   - {fileID: 832575519}
   - {fileID: 1578108167}
   - {fileID: 392837251}
+  - {fileID: 236728150}
   - {fileID: 1768884856}
