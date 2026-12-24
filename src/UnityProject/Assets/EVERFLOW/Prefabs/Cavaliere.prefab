@@ -533,6 +533,188 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &2535591214782396957
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 281865619988085952}
+  - component: {fileID: 1948940665817211419}
+  m_Layer: 0
+  m_Name: ControlloTuttiSvantaggio
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &281865619988085952
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2535591214782396957}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2169645911434206756}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1948940665817211419
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2535591214782396957}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 280989d249f9b482d890a5f97137f44b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: GameCreator.Runtime.Core::GameCreator.Runtime.VisualScripting.Actions
+  m_Instructions:
+    m_Instructions:
+    - rid: 2333083948721111545
+    - rid: 2333083948721111614
+  references:
+    version: 2
+    RefIds:
+    - rid: 2333083948721111545
+      type: {class: InstructionLogicCheckConditions, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Conditions:
+          m_Conditions:
+          - rid: 2333083948721111546
+          - rid: 2333083948721111547
+          - rid: 2333083948721111548
+    - rid: 2333083948721111546
+      type: {class: ConditionCompareStat, ns: GameCreator.Runtime.Stats, asm: GameCreator.Runtime.Stats}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Sign: 1
+        m_Traits:
+          m_Property:
+            rid: 2333083948721111565
+        m_Stat:
+          m_Property:
+            rid: 2333083948721111550
+        m_CompareTo:
+          m_Comparison: 4
+          m_CompareTo:
+            m_Property:
+              rid: 2333083948721111551
+    - rid: 2333083948721111547
+      type: {class: ConditionCompareStat, ns: GameCreator.Runtime.Stats, asm: GameCreator.Runtime.Stats}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Sign: 1
+        m_Traits:
+          m_Property:
+            rid: 2333083948721111566
+        m_Stat:
+          m_Property:
+            rid: 2333083948721111553
+        m_CompareTo:
+          m_Comparison: 4
+          m_CompareTo:
+            m_Property:
+              rid: 2333083948721111554
+    - rid: 2333083948721111548
+      type: {class: ConditionCompareStat, ns: GameCreator.Runtime.Stats, asm: GameCreator.Runtime.Stats}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Sign: 1
+        m_Traits:
+          m_Property:
+            rid: 2333083948721111567
+        m_Stat:
+          m_Property:
+            rid: 2333083948721111556
+        m_CompareTo:
+          m_Comparison: 4
+          m_CompareTo:
+            m_Property:
+              rid: 2333083948721111557
+    - rid: 2333083948721111550
+      type: {class: GetStatInstance, ns: GameCreator.Runtime.Stats, asm: GameCreator.Runtime.Stats}
+      data:
+        m_Stat: {fileID: 11400000, guid: 4ea7fc553bdfa9d478cc180f40d390b2, type: 2}
+    - rid: 2333083948721111551
+      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: 2
+    - rid: 2333083948721111553
+      type: {class: GetStatInstance, ns: GameCreator.Runtime.Stats, asm: GameCreator.Runtime.Stats}
+      data:
+        m_Stat: {fileID: 11400000, guid: 9784d3542f7b4654a93780cd2f36dd96, type: 2}
+    - rid: 2333083948721111554
+      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: 2
+    - rid: 2333083948721111556
+      type: {class: GetStatInstance, ns: GameCreator.Runtime.Stats, asm: GameCreator.Runtime.Stats}
+      data:
+        m_Stat: {fileID: 11400000, guid: 3730664acf6f1dd4ca27892faa8fa1a5, type: 2}
+    - rid: 2333083948721111557
+      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: 2
+    - rid: 2333083948721111565
+      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_GameObject: {fileID: 3304604276823542952}
+    - rid: 2333083948721111566
+      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_GameObject: {fileID: 3304604276823542952}
+    - rid: 2333083948721111567
+      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_GameObject: {fileID: 3304604276823542952}
+    - rid: 2333083948721111614
+      type: {class: InstructionBooleanSetBool, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Set:
+          m_Property:
+            rid: 2333083948721111615
+        m_From:
+          m_Property:
+            rid: 2333083948721111616
+    - rid: 2333083948721111615
+      type: {class: SetBoolLocalName, ns: GameCreator.Runtime.Variables, asm: GameCreator.Runtime.Core}
+      data:
+        m_Variable:
+          m_TypeID:
+            m_String: boolean
+          m_Variable:
+            rid: 2333083948721111617
+          m_Name:
+            m_String: Rifiuta
+            m_ID: 1969030289
+    - rid: 2333083948721111616
+      type: {class: GetBoolTrue, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333083948721111617
+      type: {class: PropertyGetGameObject, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Property:
+          rid: 2333083948721111618
+    - rid: 2333083948721111618
+      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_GameObject: {fileID: 3304604276823542952}
 --- !u!1 &3304604276823542952
 GameObject:
   m_ObjectHideFlags: 0
@@ -550,6 +732,7 @@ GameObject:
   - component: {fileID: 5590391058478220476}
   - component: {fileID: -4513603457252402260}
   - component: {fileID: -1232218981666973434}
+  - component: {fileID: 1622931095040945617}
   m_Layer: 0
   m_Name: Cavaliere
   m_TagString: Player
@@ -574,6 +757,7 @@ Transform:
   - {fileID: 7554751180850083542}
   - {fileID: 8050064830423744157}
   - {fileID: 7798733202920317266}
+  - {fileID: 281865619988085952}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!33 &4645941500322258694
@@ -721,6 +905,7 @@ MonoBehaviour:
       data:
         m_Source:
         - rid: 2333083905851916346
+        - rid: 2333083948721111607
     - rid: 2333083905851916346
       type: {class: NameVariable, ns: GameCreator.Runtime.Variables, asm: GameCreator.Runtime.Core}
       data:
@@ -736,6 +921,21 @@ MonoBehaviour:
         m_Breakpoint: 0
         m_IsEnabled: 1
         m_Value: 
+    - rid: 2333083948721111607
+      type: {class: NameVariable, ns: GameCreator.Runtime.Variables, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Value:
+          rid: 2333083948721111608
+        m_Name:
+          m_String: Rifiuta
+    - rid: 2333083948721111608
+      type: {class: ValueBool, ns: GameCreator.Runtime.Variables, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Value: 0
 --- !u!114 &5590391058478220476
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -755,13 +955,16 @@ MonoBehaviour:
     - rid: 2333083905851916349
     - rid: 2333083905851916356
     - rid: 2333083905851916363
+    - rid: 2333083948721111619
+    - rid: 2333083948721111538
+    - rid: 2333083948721111569
     - rid: 2333083940707631508
     - rid: 2333083940707631511
     - rid: 2333083940707631514
     - rid: 2333083940707631516
     - rid: 2333083940707631518
-    - rid: 2333083905851916370
-    - rid: 2333083905851916383
+    - rid: 2333083948721111624
+    - rid: 2333083948721111625
   m_TriggerEvent:
     rid: 2333083905851916348
   references:
@@ -899,96 +1102,6 @@ MonoBehaviour:
       type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
         m_Value: 6.9999
-    - rid: 2333083905851916370
-      type: {class: InstructionLogicCheckConditions, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
-      data:
-        m_Breakpoint: 0
-        m_IsEnabled: 1
-        m_Conditions:
-          m_Conditions:
-          - rid: 2333083905851916371
-          - rid: 2333083905851916372
-          - rid: 2333083905851916373
-    - rid: 2333083905851916371
-      type: {class: ConditionCompareStat, ns: GameCreator.Runtime.Stats, asm: GameCreator.Runtime.Stats}
-      data:
-        m_Breakpoint: 0
-        m_IsEnabled: 1
-        m_Sign: 1
-        m_Traits:
-          m_Property:
-            rid: 2333083905851916404
-        m_Stat:
-          m_Property:
-            rid: 2333083905851916375
-        m_CompareTo:
-          m_Comparison: 2
-          m_CompareTo:
-            m_Property:
-              rid: 2333083905851916376
-    - rid: 2333083905851916372
-      type: {class: ConditionCompareStat, ns: GameCreator.Runtime.Stats, asm: GameCreator.Runtime.Stats}
-      data:
-        m_Breakpoint: 0
-        m_IsEnabled: 1
-        m_Sign: 1
-        m_Traits:
-          m_Property:
-            rid: 2333083905851916405
-        m_Stat:
-          m_Property:
-            rid: 2333083905851916378
-        m_CompareTo:
-          m_Comparison: 2
-          m_CompareTo:
-            m_Property:
-              rid: 2333083905851916379
-    - rid: 2333083905851916373
-      type: {class: ConditionCompareStat, ns: GameCreator.Runtime.Stats, asm: GameCreator.Runtime.Stats}
-      data:
-        m_Breakpoint: 0
-        m_IsEnabled: 1
-        m_Sign: 1
-        m_Traits:
-          m_Property:
-            rid: 2333083905851916406
-        m_Stat:
-          m_Property:
-            rid: 2333083905851916381
-        m_CompareTo:
-          m_Comparison: 2
-          m_CompareTo:
-            m_Property:
-              rid: 2333083905851916382
-    - rid: 2333083905851916375
-      type: {class: GetStatInstance, ns: GameCreator.Runtime.Stats, asm: GameCreator.Runtime.Stats}
-      data:
-        m_Stat: {fileID: 11400000, guid: 4ea7fc553bdfa9d478cc180f40d390b2, type: 2}
-    - rid: 2333083905851916376
-      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Value: 5
-    - rid: 2333083905851916378
-      type: {class: GetStatInstance, ns: GameCreator.Runtime.Stats, asm: GameCreator.Runtime.Stats}
-      data:
-        m_Stat: {fileID: 11400000, guid: 9784d3542f7b4654a93780cd2f36dd96, type: 2}
-    - rid: 2333083905851916379
-      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Value: 5
-    - rid: 2333083905851916381
-      type: {class: GetStatInstance, ns: GameCreator.Runtime.Stats, asm: GameCreator.Runtime.Stats}
-      data:
-        m_Stat: {fileID: 11400000, guid: 3730664acf6f1dd4ca27892faa8fa1a5, type: 2}
-    - rid: 2333083905851916382
-      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Value: 5
-    - rid: 2333083905851916383
-      type: {class: InstructionLogicRestartInstructions, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
-      data:
-        m_Breakpoint: 0
-        m_IsEnabled: 1
     - rid: 2333083905851916384
       type: {class: InstructionTextJoin, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
       data:
@@ -1012,8 +1125,8 @@ MonoBehaviour:
           m_Variable:
             rid: 2333083905851916407
           m_Name:
-            m_String: nomeCavaliere
-            m_ID: -834243398
+            m_String: KnightName
+            m_ID: -1486568720
     - rid: 2333083905851916386
       type: {class: GetStringGlobalList, ns: GameCreator.Runtime.Variables, asm: GameCreator.Runtime.Core}
       data:
@@ -1053,8 +1166,8 @@ MonoBehaviour:
           m_Variable:
             rid: 2333083905851916408
           m_Name:
-            m_String: nomeCavaliere
-            m_ID: -834243398
+            m_String: KnightName
+            m_ID: -1486568720
     - rid: 2333083905851916393
       type: {class: GetStringLocalName, ns: GameCreator.Runtime.Variables, asm: GameCreator.Runtime.Core}
       data:
@@ -1085,15 +1198,6 @@ MonoBehaviour:
       type: {class: GetGameObjectSelf, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data: 
     - rid: 2333083905851916403
-      type: {class: GetGameObjectSelf, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data: 
-    - rid: 2333083905851916404
-      type: {class: GetGameObjectSelf, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data: 
-    - rid: 2333083905851916405
-      type: {class: GetGameObjectSelf, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data: 
-    - rid: 2333083905851916406
       type: {class: GetGameObjectSelf, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data: 
     - rid: 2333083905851916407
@@ -1212,6 +1316,114 @@ MonoBehaviour:
       type: {class: GetStringString, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
         m_Value: NomeCavaliere
+    - rid: 2333083948721111538
+      type: {class: InstructionLogicRunActions, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Actions:
+          m_Property:
+            rid: 2333083948721111540
+        m_WaitToFinish: 1
+    - rid: 2333083948721111540
+      type: {class: GetGameObjectSelf, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333083948721111569
+      type: {class: InstructionLogicRunActions, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Actions:
+          m_Property:
+            rid: 2333083948721111571
+        m_WaitToFinish: 1
+    - rid: 2333083948721111571
+      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_GameObject: {fileID: 2535591214782396957}
+    - rid: 2333083948721111619
+      type: {class: InstructionBooleanSetBool, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Set:
+          m_Property:
+            rid: 2333083948721111620
+        m_From:
+          m_Property:
+            rid: 2333083948721111621
+    - rid: 2333083948721111620
+      type: {class: SetBoolLocalName, ns: GameCreator.Runtime.Variables, asm: GameCreator.Runtime.Core}
+      data:
+        m_Variable:
+          m_TypeID:
+            m_String: boolean
+          m_Variable:
+            rid: 2333083948721111622
+          m_Name:
+            m_String: Rifiuta
+            m_ID: 1969030289
+    - rid: 2333083948721111621
+      type: {class: GetBoolFalse, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333083948721111622
+      type: {class: PropertyGetGameObject, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Property:
+          rid: 2333083948721111623
+    - rid: 2333083948721111623
+      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_GameObject: {fileID: 3304604276823542952}
+    - rid: 2333083948721111624
+      type: {class: InstructionLogicCheckConditions, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Conditions:
+          m_Conditions:
+          - rid: 2333083948721111626
+    - rid: 2333083948721111625
+      type: {class: InstructionLogicRestartInstructions, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+    - rid: 2333083948721111626
+      type: {class: ConditionMathCompareBooleans, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Sign: 1
+        m_Value:
+          m_Property:
+            rid: 2333083948721111627
+        m_Comparison: 0
+        m_CompareTo:
+          m_Property:
+            rid: 2333083948721111628
+    - rid: 2333083948721111627
+      type: {class: GetBoolLocalName, ns: GameCreator.Runtime.Variables, asm: GameCreator.Runtime.Core}
+      data:
+        m_Variable:
+          m_TypeID:
+            m_String: boolean
+          m_Variable:
+            rid: 2333083948721111629
+          m_Name:
+            m_String: Rifiuta
+            m_ID: 1969030289
+    - rid: 2333083948721111628
+      type: {class: GetBoolTrue, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333083948721111629
+      type: {class: PropertyGetGameObject, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Property:
+          rid: 2333083948721111630
+    - rid: 2333083948721111630
+      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_GameObject: {fileID: 3304604276823542952}
 --- !u!114 &-4513603457252402260
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1251,6 +1463,153 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &1622931095040945617
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3304604276823542952}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 280989d249f9b482d890a5f97137f44b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: GameCreator.Runtime.Core::GameCreator.Runtime.VisualScripting.Actions
+  m_Instructions:
+    m_Instructions:
+    - rid: 2333083948721111518
+    - rid: 2333083948721111609
+  references:
+    version: 2
+    RefIds:
+    - rid: 2333083948721111518
+      type: {class: InstructionLogicCheckConditions, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Conditions:
+          m_Conditions:
+          - rid: 2333083948721111519
+          - rid: 2333083948721111520
+          - rid: 2333083948721111521
+    - rid: 2333083948721111519
+      type: {class: ConditionCompareStat, ns: GameCreator.Runtime.Stats, asm: GameCreator.Runtime.Stats}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Sign: 1
+        m_Traits:
+          m_Property:
+            rid: 2333083948721111522
+        m_Stat:
+          m_Property:
+            rid: 2333083948721111523
+        m_CompareTo:
+          m_Comparison: 5
+          m_CompareTo:
+            m_Property:
+              rid: 2333083948721111524
+    - rid: 2333083948721111520
+      type: {class: ConditionCompareStat, ns: GameCreator.Runtime.Stats, asm: GameCreator.Runtime.Stats}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Sign: 1
+        m_Traits:
+          m_Property:
+            rid: 2333083948721111525
+        m_Stat:
+          m_Property:
+            rid: 2333083948721111526
+        m_CompareTo:
+          m_Comparison: 5
+          m_CompareTo:
+            m_Property:
+              rid: 2333083948721111527
+    - rid: 2333083948721111521
+      type: {class: ConditionCompareStat, ns: GameCreator.Runtime.Stats, asm: GameCreator.Runtime.Stats}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Sign: 1
+        m_Traits:
+          m_Property:
+            rid: 2333083948721111528
+        m_Stat:
+          m_Property:
+            rid: 2333083948721111529
+        m_CompareTo:
+          m_Comparison: 5
+          m_CompareTo:
+            m_Property:
+              rid: 2333083948721111530
+    - rid: 2333083948721111522
+      type: {class: GetGameObjectSelf, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333083948721111523
+      type: {class: GetStatInstance, ns: GameCreator.Runtime.Stats, asm: GameCreator.Runtime.Stats}
+      data:
+        m_Stat: {fileID: 11400000, guid: 4ea7fc553bdfa9d478cc180f40d390b2, type: 2}
+    - rid: 2333083948721111524
+      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: 5
+    - rid: 2333083948721111525
+      type: {class: GetGameObjectSelf, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333083948721111526
+      type: {class: GetStatInstance, ns: GameCreator.Runtime.Stats, asm: GameCreator.Runtime.Stats}
+      data:
+        m_Stat: {fileID: 11400000, guid: 9784d3542f7b4654a93780cd2f36dd96, type: 2}
+    - rid: 2333083948721111527
+      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: 5
+    - rid: 2333083948721111528
+      type: {class: GetGameObjectSelf, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333083948721111529
+      type: {class: GetStatInstance, ns: GameCreator.Runtime.Stats, asm: GameCreator.Runtime.Stats}
+      data:
+        m_Stat: {fileID: 11400000, guid: 3730664acf6f1dd4ca27892faa8fa1a5, type: 2}
+    - rid: 2333083948721111530
+      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: 5
+    - rid: 2333083948721111609
+      type: {class: InstructionBooleanSetBool, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Set:
+          m_Property:
+            rid: 2333083948721111610
+        m_From:
+          m_Property:
+            rid: 2333083948721111611
+    - rid: 2333083948721111610
+      type: {class: SetBoolLocalName, ns: GameCreator.Runtime.Variables, asm: GameCreator.Runtime.Core}
+      data:
+        m_Variable:
+          m_TypeID:
+            m_String: boolean
+          m_Variable:
+            rid: 2333083948721111612
+          m_Name:
+            m_String: Rifiuta
+            m_ID: 1969030289
+    - rid: 2333083948721111611
+      type: {class: GetBoolTrue, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333083948721111612
+      type: {class: PropertyGetGameObject, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Property:
+          rid: 2333083948721111613
+    - rid: 2333083948721111613
+      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_GameObject: {fileID: 3304604276823542952}
 --- !u!1 &4185029078176552268
 GameObject:
   m_ObjectHideFlags: 0
