@@ -41333,7 +41333,7 @@ MonoBehaviour:
     - rid: 2333083803249803267
       type: {class: Content, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
       data:
-        m_Dirty: 10152
+        m_Dirty: 60118
         m_Data:
           m_Keys: aaf8f7866272df4a524b17ab5e13d6d758233ef1b4b0564cfbb53254a86e3ef96b9a4174f699b9cabc37a5d5232b227df83c0b786ba64ef2fe390a2824b8f674f5fb9af3133185a570f6385b820418c150e084b2546c9ccc
           m_Values:
@@ -42456,7 +42456,7 @@ MonoBehaviour:
       type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
         m_Text:
-          m_Text: Sei nella A1.
+          m_Text: Sei a Dunbrae.
     - rid: 2333083971788996890
       type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data: 
@@ -42602,7 +42602,7 @@ MonoBehaviour:
       type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
         m_Text:
-          m_Text: Dove vuoi andare?
+          m_Text: Sei a Corvalen.
     - rid: 2333083971788996917
       type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data: 
