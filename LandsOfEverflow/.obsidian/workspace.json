@@ -41,12 +41,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Game design template/Quests/Quest Final Zone.md",
+                "file": "Game design template/Quests/Quest Ideas.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Quest Final Zone"
+              "title": "Quest Ideas"
             }
           }
         ],
@@ -219,6 +222,7 @@
   },
   "active": "1a126abd3b2e0aeb",
   "lastOpenFiles": [
+    "Game design template/Quests/Quest Final Zone.md",
     "Game design template/Features/Features/World Map/Schema World Map.canvas",
     "Game design template/Features/Features/UI.md",
     "Game design template/Features/Features/World Map/World Map.md",
@@ -238,7 +242,6 @@
     "Game design template/Design pillars.md",
     "Game design template/Quests/Quests List.md",
     "Game design template/Quests/Quest Starting Zone.md",
-    "Game design template/Quests/Quest Final Zone.md",
     "Game design template/Game loops/Progression.canvas",
     "Game design template/Characters/Characters.md",
     "Game design template/Quests/Quests Action Zone/Quests C/Quest C3.md",
