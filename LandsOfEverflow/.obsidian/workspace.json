@@ -39,17 +39,17 @@
             "id": "1a126abd3b2e0aeb",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "Game design template/Quests/Quest Ideas.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
+                "file": "Game design template/Features/Features/World Map/Schema World Map.canvas",
+                "viewState": {
+                  "x": -27.5,
+                  "y": -186.5,
+                  "zoom": -0.2993332211570303
+                }
               },
-              "icon": "lucide-file",
-              "title": "Quest Ideas"
+              "icon": "lucide-layout-dashboard",
+              "title": "Schema World Map"
             }
           }
         ],
@@ -222,11 +222,11 @@
   },
   "active": "1a126abd3b2e0aeb",
   "lastOpenFiles": [
-    "Game design template/Quests/Quest Final Zone.md",
-    "Game design template/Features/Features/World Map/Schema World Map.canvas",
-    "Game design template/Features/Features/UI.md",
     "Game design template/Features/Features/World Map/World Map.md",
+    "Game design template/Features/Features/World Map/Schema World Map.canvas",
     "Game design template/Quests/Quest Ideas.md",
+    "Game design template/Quests/Quest Final Zone.md",
+    "Game design template/Features/Features/UI.md",
     "Game design template/Features/Features/Quest System.md",
     "Background Research/Risorse/Links Risorse.md",
     "Background Research/References/References.md",

@@ -266,6 +266,8 @@ MonoBehaviour:
   m_Instructions:
     m_Instructions:
     - rid: 2333083905851916505
+    - rid: 2333084009215295757
+    - rid: 2333084009215295758
     - rid: 2333083974125748587
     - rid: 2333083996161835526
   m_TriggerEvent:
@@ -350,6 +352,46 @@ MonoBehaviour:
       type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
         m_GameObject: {fileID: 539626200}
+    - rid: 2333084009215295757
+      type: {class: InstructionLogicCallMethod, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Method:
+          m_PersistentCalls:
+            m_Calls:
+            - m_Target: {fileID: 2140077632}
+              m_TargetAssemblyTypeName: WeatherBridge, Assembly-CSharp
+              m_MethodName: SetWeather
+              m_Mode: 5
+              m_Arguments:
+                m_ObjectArgument: {fileID: 0}
+                m_ObjectArgumentAssemblyTypeName: 
+                m_IntArgument: 0
+                m_FloatArgument: 0
+                m_StringArgument: Ev-Nebbia-Leggera
+                m_BoolArgument: 0
+              m_CallState: 2
+    - rid: 2333084009215295758
+      type: {class: InstructionLogicCallMethod, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Method:
+          m_PersistentCalls:
+            m_Calls:
+            - m_Target: {fileID: 2140077632}
+              m_TargetAssemblyTypeName: WeatherBridge, Assembly-CSharp
+              m_MethodName: SetTimeOfDay
+              m_Mode: 5
+              m_Arguments:
+                m_ObjectArgument: {fileID: 0}
+                m_ObjectArgumentAssemblyTypeName: 
+                m_IntArgument: 0
+                m_FloatArgument: 0
+                m_StringArgument: giorno
+                m_BoolArgument: 0
+              m_CallState: 2
 --- !u!65 &34550586
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -680,6 +722,8 @@ MonoBehaviour:
   m_Instructions:
     m_Instructions:
     - rid: 2333083905851916505
+    - rid: 2333084009215295767
+    - rid: 2333084009215295768
     - rid: 2333083974125748617
     - rid: 2333083996161835536
   m_TriggerEvent:
@@ -764,6 +808,46 @@ MonoBehaviour:
       type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
         m_GameObject: {fileID: 539626200}
+    - rid: 2333084009215295767
+      type: {class: InstructionLogicCallMethod, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Method:
+          m_PersistentCalls:
+            m_Calls:
+            - m_Target: {fileID: 2140077632}
+              m_TargetAssemblyTypeName: WeatherBridge, Assembly-CSharp
+              m_MethodName: SetWeather
+              m_Mode: 5
+              m_Arguments:
+                m_ObjectArgument: {fileID: 0}
+                m_ObjectArgumentAssemblyTypeName: 
+                m_IntArgument: 0
+                m_FloatArgument: 0
+                m_StringArgument: Ev-Nebbia-Pesante-Azzurra
+                m_BoolArgument: 0
+              m_CallState: 2
+    - rid: 2333084009215295768
+      type: {class: InstructionLogicCallMethod, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Method:
+          m_PersistentCalls:
+            m_Calls:
+            - m_Target: {fileID: 2140077632}
+              m_TargetAssemblyTypeName: WeatherBridge, Assembly-CSharp
+              m_MethodName: SetTimeOfDay
+              m_Mode: 5
+              m_Arguments:
+                m_ObjectArgument: {fileID: 0}
+                m_ObjectArgumentAssemblyTypeName: 
+                m_IntArgument: 0
+                m_FloatArgument: 0
+                m_StringArgument: mattino
+                m_BoolArgument: 0
+              m_CallState: 2
 --- !u!65 &86762001
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -13210,6 +13294,8 @@ MonoBehaviour:
   m_Instructions:
     m_Instructions:
     - rid: 2333083905851916505
+    - rid: 2333084009215295755
+    - rid: 2333084009215295756
     - rid: 2333083974125748581
     - rid: 2333083996161835524
   m_TriggerEvent:
@@ -13294,6 +13380,46 @@ MonoBehaviour:
       type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
         m_GameObject: {fileID: 539626200}
+    - rid: 2333084009215295755
+      type: {class: InstructionLogicCallMethod, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Method:
+          m_PersistentCalls:
+            m_Calls:
+            - m_Target: {fileID: 2140077632}
+              m_TargetAssemblyTypeName: WeatherBridge, Assembly-CSharp
+              m_MethodName: SetWeather
+              m_Mode: 5
+              m_Arguments:
+                m_ObjectArgument: {fileID: 0}
+                m_ObjectArgumentAssemblyTypeName: 
+                m_IntArgument: 0
+                m_FloatArgument: 0
+                m_StringArgument: Ev-Nebbia-Leggera
+                m_BoolArgument: 0
+              m_CallState: 2
+    - rid: 2333084009215295756
+      type: {class: InstructionLogicCallMethod, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Method:
+          m_PersistentCalls:
+            m_Calls:
+            - m_Target: {fileID: 2140077632}
+              m_TargetAssemblyTypeName: WeatherBridge, Assembly-CSharp
+              m_MethodName: SetTimeOfDay
+              m_Mode: 5
+              m_Arguments:
+                m_ObjectArgument: {fileID: 0}
+                m_ObjectArgumentAssemblyTypeName: 
+                m_IntArgument: 0
+                m_FloatArgument: 0
+                m_StringArgument: giorno
+                m_BoolArgument: 0
+              m_CallState: 2
 --- !u!65 &495039756
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -14316,6 +14442,8 @@ MonoBehaviour:
   m_Instructions:
     m_Instructions:
     - rid: 2333083905851916505
+    - rid: 2333084009215295765
+    - rid: 2333084009215295766
     - rid: 2333083974125748611
     - rid: 2333083996161835534
   m_TriggerEvent:
@@ -14400,6 +14528,46 @@ MonoBehaviour:
       type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
         m_GameObject: {fileID: 539626200}
+    - rid: 2333084009215295765
+      type: {class: InstructionLogicCallMethod, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Method:
+          m_PersistentCalls:
+            m_Calls:
+            - m_Target: {fileID: 2140077632}
+              m_TargetAssemblyTypeName: WeatherBridge, Assembly-CSharp
+              m_MethodName: SetWeather
+              m_Mode: 5
+              m_Arguments:
+                m_ObjectArgument: {fileID: 0}
+                m_ObjectArgumentAssemblyTypeName: 
+                m_IntArgument: 0
+                m_FloatArgument: 0
+                m_StringArgument: Ev-Nebbia
+                m_BoolArgument: 0
+              m_CallState: 2
+    - rid: 2333084009215295766
+      type: {class: InstructionLogicCallMethod, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Method:
+          m_PersistentCalls:
+            m_Calls:
+            - m_Target: {fileID: 2140077632}
+              m_TargetAssemblyTypeName: WeatherBridge, Assembly-CSharp
+              m_MethodName: SetTimeOfDay
+              m_Mode: 5
+              m_Arguments:
+                m_ObjectArgument: {fileID: 0}
+                m_ObjectArgumentAssemblyTypeName: 
+                m_IntArgument: 0
+                m_FloatArgument: 0
+                m_StringArgument: mattino
+                m_BoolArgument: 0
+              m_CallState: 2
 --- !u!65 &676590804
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -15955,7 +16123,7 @@ MonoBehaviour:
       data:
         m_Dirty: 10152
         m_Data:
-          m_Keys: 127ad6dc27be486b585ddf1f5e379732c2930008b9a11d6d089ec73f90aac10a3a35711abea368fc72141affe7a661308cfc14f9437f10231e4a967e5d77e3efdbf1e64b84ab636b2c0b73d850e48b60ac390a509eee844478b7ef82aa30d416b4217f3dc6b45813d1f91d4afc24ec26097fd4095a558136df5a24a5fd642519344f59258145bf3978c4ee2a5ac7c6c400f140dae9b7178accc213d6b58aea59dd92886822f2ad904e9bf4265911667e
+          m_Keys: 127ad6dc27be486b585ddf1f5e379732c2930008b9a11d6d089ec73f90aac10a3a35711abea368fc72141affe7a661308cfc14f9437f10231e4a967e5d77e3efdbf1e64b84ab636b2c0b73d850e48b60ac390a509eee844478b7ef82aa30d416b4217f3dc6b45813d1f91d4afc24ec26097fd4095a558136df5a24a5fd642519344f59258145bf3978c4ee2a5ac7c6c400f140dae9b7178accc213d6b58aea59dd92886822f2ad904e9bf4265911667e66cfe84cfe1727c5ff729a7fad7dae65
           m_Values:
           - m_Id: -589923822
             m_Value:
@@ -16089,14 +16257,26 @@ MonoBehaviour:
           - m_Id: 2120618329
             m_Value:
               rid: 2333083971948642396
+          - m_Id: 1290325862
+            m_Value:
+              rid: 2333084009215295672
+          - m_Id: -987293698
+            m_Value:
+              rid: 2333084009215295673
+          - m_Id: 2140828415
+            m_Value:
+              rid: 2333084009215295674
+          - m_Id: 1705934253
+            m_Value:
+              rid: 2333084009215295675
         m_Nodes:
-          m_Keys: 127ad6dc27be486b585ddf1f5e379732c2930008b9a11d6d089ec73f90aac10a3a35711abea368fc72141affe7a661308cfc14f9437f10231e4a967e5d77e3efdbf1e64b84ab636b2c0b73d850e48b60ac390a509eee844478b7ef82aa30d416b4217f3dc6b45813d1f91d4afc24ec26097fd4095a558136df5a24a5fd642519344f59258145bf3978c4ee2a5ac7c6c400f140dae9b7178accc213d6b58aea59dd92886822f2ad904e9bf4265911667e
+          m_Keys: 127ad6dc27be486b585ddf1f5e379732c2930008b9a11d6d089ec73f90aac10a3a35711abea368fc72141affe7a661308cfc14f9437f10231e4a967e5d77e3efdbf1e64b84ab636b2c0b73d850e48b60ac390a509eee844478b7ef82aa30d416b4217f3dc6b45813d1f91d4afc24ec26097fd4095a558136df5a24a5fd642519344f59258145bf3978c4ee2a5ac7c6c400f140dae9b7178accc213d6b58aea59dd92886822f2ad904e9bf4265911667e66cfe84cfe1727c5ff729a7fad7dae65
           m_Values:
           - m_Id: -589923822
             m_Parent: 1799929383
             m_Children: 
           - m_Id: 1799929383
-            m_Parent: -1
+            m_Parent: 1290325862
             m_Children: 127ad6dc585ddf1f5e379732c293000800f140da
           - m_Id: 534732120
             m_Parent: 1799929383
@@ -16120,7 +16300,7 @@ MonoBehaviour:
             m_Parent: 1070046728
             m_Children: 
           - m_Id: -60251202
-            m_Parent: -1
+            m_Parent: -987293698
             m_Children: 72141affe7a661308cfc14f9437f1023ccc213d6
           - m_Id: -15068046
             m_Parent: -60251202
@@ -16147,7 +16327,7 @@ MonoBehaviour:
             m_Parent: -270305443
             m_Children: 
           - m_Id: -663549140
-            m_Parent: -1
+            m_Parent: 2140828415
             m_Children: 50e48b60ac390a509eee844478b7ef82dd928868
           - m_Id: 1619780688
             m_Parent: -663549140
@@ -16174,7 +16354,7 @@ MonoBehaviour:
             m_Parent: 1031741876
             m_Children: 
           - m_Id: 653010172
-            m_Parent: -1
+            m_Parent: 1705934253
             m_Children: 097fd4095a558136df5a24a5fd6425194e9bf426
           - m_Id: 164921097
             m_Parent: 653010172
@@ -16224,7 +16404,19 @@ MonoBehaviour:
           - m_Id: 2120618329
             m_Parent: -1
             m_Children: 
-        m_Roots: 27be486be9b7178ab9a11d6d089ec73fbea368fcb58aea591e4a967e5d77e3ef2c0b73d822f2ad90aa30d416b4217f3dfc24ec265911667e344f59258145bf39
+          - m_Id: 1290325862
+            m_Parent: -1
+            m_Children: 27be486b
+          - m_Id: -987293698
+            m_Parent: -1
+            m_Children: bea368fc
+          - m_Id: 2140828415
+            m_Parent: -1
+            m_Children: 2c0b73d8
+          - m_Id: 1705934253
+            m_Parent: -1
+            m_Children: fc24ec26
+        m_Roots: 66cfe84ce9b7178ab9a11d6d089ec73ffe1727c5b58aea591e4a967e5d77e3efff729a7f22f2ad90aa30d416b4217f3dad7dae655911667e344f59258145bf39
         m_Roles:
         - m_Actor: {fileID: 11400000, guid: 44fbb2ff400014d33a4e050b60130097, type: 2}
           m_Target:
@@ -16300,7 +16492,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083948721112015
+              rid: 2333084009215295676
           m_Values: []
         m_Audio:
           m_Property:
@@ -16332,7 +16524,7 @@ MonoBehaviour:
           m_Property:
             rid: 2333083948721112018
         m_Tag:
-          m_String: B1
+          m_String: 
         m_Jump:
           m_Jump: 0
           m_JumpTo:
@@ -16600,7 +16792,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083948721112047
+              rid: 2333084009215295730
           m_Values: []
         m_Audio:
           m_Property:
@@ -16653,7 +16845,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083948721112055
+              rid: 2333084009215295731
           m_Values: []
         m_Audio:
           m_Property:
@@ -16707,7 +16899,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083971788996608
+              rid: 2333084009215295677
           m_Values: []
         m_Audio:
           m_Property:
@@ -16739,7 +16931,7 @@ MonoBehaviour:
           m_Property:
             rid: 2333083971788996611
         m_Tag:
-          m_String: B2
+          m_String: 
         m_Jump:
           m_Jump: 0
           m_JumpTo:
@@ -17058,7 +17250,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083971788996645
+              rid: 2333084009215295732
           m_Values: []
         m_Audio:
           m_Property:
@@ -17111,7 +17303,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083971788996653
+              rid: 2333084009215295733
           m_Values: []
         m_Audio:
           m_Property:
@@ -17165,7 +17357,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083971788996662
+              rid: 2333084009215295678
           m_Values: []
         m_Audio:
           m_Property:
@@ -17197,7 +17389,7 @@ MonoBehaviour:
           m_Property:
             rid: 2333083971788996665
         m_Tag:
-          m_String: B3
+          m_String: 
         m_Jump:
           m_Jump: 0
           m_JumpTo:
@@ -17516,7 +17708,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083971788996699
+              rid: 2333084009215295734
           m_Values: []
         m_Audio:
           m_Property:
@@ -17569,7 +17761,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083971788996707
+              rid: 2333084009215295735
           m_Values: []
         m_Audio:
           m_Property:
@@ -17623,7 +17815,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083971788996716
+              rid: 2333084009215295679
           m_Values: []
         m_Audio:
           m_Property:
@@ -17655,7 +17847,7 @@ MonoBehaviour:
           m_Property:
             rid: 2333083971788996719
         m_Tag:
-          m_String: B4
+          m_String: 
         m_Jump:
           m_Jump: 0
           m_JumpTo:
@@ -17974,7 +18166,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083971788996753
+              rid: 2333084009215295736
           m_Values: []
         m_Audio:
           m_Property:
@@ -18027,7 +18219,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083971788996761
+              rid: 2333084009215295737
           m_Values: []
         m_Audio:
           m_Property:
@@ -18120,11 +18312,6 @@ MonoBehaviour:
         m_CompareTo:
           m_Property:
             rid: 2333083971788996770
-    - rid: 2333083948721112015
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: Sei nella B1.
     - rid: 2333083948721112016
       type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data: 
@@ -18288,11 +18475,6 @@ MonoBehaviour:
         m_Breakpoint: 0
         m_IsEnabled: 1
         m_Options: 0
-    - rid: 2333083948721112047
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: Vai a C1.
     - rid: 2333083948721112048
       type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data: 
@@ -18351,11 +18533,6 @@ MonoBehaviour:
         m_Breakpoint: 0
         m_IsEnabled: 1
         m_Options: 0
-    - rid: 2333083948721112055
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: Vai a C3.
     - rid: 2333083948721112056
       type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data: 
@@ -18437,11 +18614,6 @@ MonoBehaviour:
         m_CompareTo:
           m_Property:
             rid: 2333083971788996790
-    - rid: 2333083971788996608
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: Sei nella B2.
     - rid: 2333083971788996609
       type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data: 
@@ -18627,11 +18799,6 @@ MonoBehaviour:
         m_Breakpoint: 0
         m_IsEnabled: 1
         m_Options: 0
-    - rid: 2333083971788996645
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: Vai a C1.
     - rid: 2333083971788996646
       type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data: 
@@ -18690,11 +18857,6 @@ MonoBehaviour:
         m_Breakpoint: 0
         m_IsEnabled: 1
         m_Options: 0
-    - rid: 2333083971788996653
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: Vai a C2.
     - rid: 2333083971788996654
       type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data: 
@@ -18776,11 +18938,6 @@ MonoBehaviour:
         m_CompareTo:
           m_Property:
             rid: 2333083971788996810
-    - rid: 2333083971788996662
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: Sei nella B3.
     - rid: 2333083971788996663
       type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data: 
@@ -18966,11 +19123,6 @@ MonoBehaviour:
         m_Breakpoint: 0
         m_IsEnabled: 1
         m_Options: 0
-    - rid: 2333083971788996699
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: Vai a C3.
     - rid: 2333083971788996700
       type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data: 
@@ -19029,11 +19181,6 @@ MonoBehaviour:
         m_Breakpoint: 0
         m_IsEnabled: 1
         m_Options: 0
-    - rid: 2333083971788996707
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: Vai a C2.
     - rid: 2333083971788996708
       type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data: 
@@ -19115,11 +19262,6 @@ MonoBehaviour:
         m_CompareTo:
           m_Property:
             rid: 2333083971788996830
-    - rid: 2333083971788996716
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: Sei nella B4.
     - rid: 2333083971788996717
       type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data: 
@@ -19305,11 +19447,6 @@ MonoBehaviour:
         m_Breakpoint: 0
         m_IsEnabled: 1
         m_Options: 0
-    - rid: 2333083971788996753
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: Vai a C3.
     - rid: 2333083971788996754
       type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data: 
@@ -19368,11 +19505,6 @@ MonoBehaviour:
         m_Breakpoint: 0
         m_IsEnabled: 1
         m_Options: 0
-    - rid: 2333083971788996761
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: Vai a C1.
     - rid: 2333083971788996762
       type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data: 
@@ -23321,6 +23453,454 @@ MonoBehaviour:
     - rid: 2333083971948643315
       type: {class: GetBoolTrue, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data: 
+    - rid: 2333084009215295672
+      type: {class: Node, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_NodeType:
+          rid: 2333084009215295680
+        m_Conditions:
+          m_Conditions:
+            m_Conditions:
+            - rid: 2333084009215295681
+        m_Text:
+          m_Text:
+            m_Property:
+              rid: 2333084009215295715
+          m_Values: []
+        m_Audio:
+          m_Property:
+            rid: 2333084009215295683
+        m_Acting:
+          m_Portrait: 3
+          m_Actor: {fileID: 11400000, guid: 44fbb2ff400014d33a4e050b60130097, type: 2}
+          m_Expression: 0
+        m_Animation: {fileID: 0}
+        m_AnimationData:
+          m_AvatarMask: {fileID: 0}
+          m_BlendMode: 0
+          m_Delay: 0
+          m_Speed: 1
+          m_UseRootMotion: 0
+          m_TransitionIn: 0.1
+          m_TransitionOut: 0.1
+        m_Sequence:
+          m_Tracks:
+          - rid: 2333084009215295684
+        m_OnStart:
+          m_Instructions:
+            m_Instructions: []
+        m_OnFinish:
+          m_Instructions:
+            m_Instructions: []
+        m_Duration: 0
+        m_Timeout:
+          m_Property:
+            rid: 2333084009215295685
+        m_Tag:
+          m_String: B1
+        m_Jump:
+          m_Jump: 0
+          m_JumpTo:
+            m_String: 
+    - rid: 2333084009215295673
+      type: {class: Node, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_NodeType:
+          rid: 2333084009215295686
+        m_Conditions:
+          m_Conditions:
+            m_Conditions:
+            - rid: 2333084009215295687
+        m_Text:
+          m_Text:
+            m_Property:
+              rid: 2333084009215295716
+          m_Values: []
+        m_Audio:
+          m_Property:
+            rid: 2333084009215295689
+        m_Acting:
+          m_Portrait: 3
+          m_Actor: {fileID: 11400000, guid: 44fbb2ff400014d33a4e050b60130097, type: 2}
+          m_Expression: 0
+        m_Animation: {fileID: 0}
+        m_AnimationData:
+          m_AvatarMask: {fileID: 0}
+          m_BlendMode: 0
+          m_Delay: 0
+          m_Speed: 1
+          m_UseRootMotion: 0
+          m_TransitionIn: 0.1
+          m_TransitionOut: 0.1
+        m_Sequence:
+          m_Tracks:
+          - rid: 2333084009215295690
+        m_OnStart:
+          m_Instructions:
+            m_Instructions: []
+        m_OnFinish:
+          m_Instructions:
+            m_Instructions: []
+        m_Duration: 0
+        m_Timeout:
+          m_Property:
+            rid: 2333084009215295691
+        m_Tag:
+          m_String: B2
+        m_Jump:
+          m_Jump: 0
+          m_JumpTo:
+            m_String: 
+    - rid: 2333084009215295674
+      type: {class: Node, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_NodeType:
+          rid: 2333084009215295692
+        m_Conditions:
+          m_Conditions:
+            m_Conditions:
+            - rid: 2333084009215295693
+        m_Text:
+          m_Text:
+            m_Property:
+              rid: 2333084009215295717
+          m_Values: []
+        m_Audio:
+          m_Property:
+            rid: 2333084009215295695
+        m_Acting:
+          m_Portrait: 3
+          m_Actor: {fileID: 11400000, guid: 44fbb2ff400014d33a4e050b60130097, type: 2}
+          m_Expression: 0
+        m_Animation: {fileID: 0}
+        m_AnimationData:
+          m_AvatarMask: {fileID: 0}
+          m_BlendMode: 0
+          m_Delay: 0
+          m_Speed: 1
+          m_UseRootMotion: 0
+          m_TransitionIn: 0.1
+          m_TransitionOut: 0.1
+        m_Sequence:
+          m_Tracks:
+          - rid: 2333084009215295696
+        m_OnStart:
+          m_Instructions:
+            m_Instructions: []
+        m_OnFinish:
+          m_Instructions:
+            m_Instructions: []
+        m_Duration: 0
+        m_Timeout:
+          m_Property:
+            rid: 2333084009215295697
+        m_Tag:
+          m_String: B3
+        m_Jump:
+          m_Jump: 0
+          m_JumpTo:
+            m_String: 
+    - rid: 2333084009215295675
+      type: {class: Node, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_NodeType:
+          rid: 2333084009215295698
+        m_Conditions:
+          m_Conditions:
+            m_Conditions:
+            - rid: 2333084009215295699
+        m_Text:
+          m_Text:
+            m_Property:
+              rid: 2333084009215295718
+          m_Values: []
+        m_Audio:
+          m_Property:
+            rid: 2333084009215295701
+        m_Acting:
+          m_Portrait: 3
+          m_Actor: {fileID: 11400000, guid: 44fbb2ff400014d33a4e050b60130097, type: 2}
+          m_Expression: 0
+        m_Animation: {fileID: 0}
+        m_AnimationData:
+          m_AvatarMask: {fileID: 0}
+          m_BlendMode: 0
+          m_Delay: 0
+          m_Speed: 1
+          m_UseRootMotion: 0
+          m_TransitionIn: 0.1
+          m_TransitionOut: 0.1
+        m_Sequence:
+          m_Tracks:
+          - rid: 2333084009215295702
+        m_OnStart:
+          m_Instructions:
+            m_Instructions: []
+        m_OnFinish:
+          m_Instructions:
+            m_Instructions: []
+        m_Duration: 0
+        m_Timeout:
+          m_Property:
+            rid: 2333084009215295703
+        m_Tag:
+          m_String: B4
+        m_Jump:
+          m_Jump: 0
+          m_JumpTo:
+            m_String: 
+    - rid: 2333084009215295676
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: Che facciamo?
+    - rid: 2333084009215295677
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: Che facciamo?
+    - rid: 2333084009215295678
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: Che facciamo?
+    - rid: 2333084009215295679
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: Che facciamo?
+    - rid: 2333084009215295680
+      type: {class: NodeTypeText, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Options: 0
+    - rid: 2333084009215295681
+      type: {class: ConditionMathCompareBooleans, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Sign: 1
+        m_Value:
+          m_Property:
+            rid: 2333084009215295704
+        m_Comparison: 0
+        m_CompareTo:
+          m_Property:
+            rid: 2333084009215295705
+    - rid: 2333084009215295683
+      type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333084009215295684
+      type: {class: TrackDefault, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Clips: []
+    - rid: 2333084009215295685
+      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: 3
+    - rid: 2333084009215295686
+      type: {class: NodeTypeText, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Options: 0
+    - rid: 2333084009215295687
+      type: {class: ConditionMathCompareBooleans, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Sign: 1
+        m_Value:
+          m_Property:
+            rid: 2333084009215295706
+        m_Comparison: 0
+        m_CompareTo:
+          m_Property:
+            rid: 2333084009215295707
+    - rid: 2333084009215295689
+      type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333084009215295690
+      type: {class: TrackDefault, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Clips: []
+    - rid: 2333084009215295691
+      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: 3
+    - rid: 2333084009215295692
+      type: {class: NodeTypeText, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Options: 0
+    - rid: 2333084009215295693
+      type: {class: ConditionMathCompareBooleans, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Sign: 1
+        m_Value:
+          m_Property:
+            rid: 2333084009215295708
+        m_Comparison: 0
+        m_CompareTo:
+          m_Property:
+            rid: 2333084009215295709
+    - rid: 2333084009215295695
+      type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333084009215295696
+      type: {class: TrackDefault, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Clips: []
+    - rid: 2333084009215295697
+      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: 3
+    - rid: 2333084009215295698
+      type: {class: NodeTypeText, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Options: 0
+    - rid: 2333084009215295699
+      type: {class: ConditionMathCompareBooleans, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Sign: 1
+        m_Value:
+          m_Property:
+            rid: 2333084009215295710
+        m_Comparison: 0
+        m_CompareTo:
+          m_Property:
+            rid: 2333084009215295711
+    - rid: 2333084009215295701
+      type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333084009215295702
+      type: {class: TrackDefault, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Clips: []
+    - rid: 2333084009215295703
+      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: 3
+    - rid: 2333084009215295704
+      type: {class: GetBoolGlobalName, ns: GameCreator.Runtime.Variables, asm: GameCreator.Runtime.Core}
+      data:
+        m_Variable:
+          m_TypeID:
+            m_String: boolean
+          m_Variable: {fileID: 11400000, guid: 2da3cb17976e92f46a98b721b90aa3a9, type: 2}
+          m_Name:
+            m_String: Waypoint-B1
+            m_ID: -953575828
+    - rid: 2333084009215295705
+      type: {class: GetBoolTrue, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333084009215295706
+      type: {class: GetBoolGlobalName, ns: GameCreator.Runtime.Variables, asm: GameCreator.Runtime.Core}
+      data:
+        m_Variable:
+          m_TypeID:
+            m_String: boolean
+          m_Variable: {fileID: 11400000, guid: 2da3cb17976e92f46a98b721b90aa3a9, type: 2}
+          m_Name:
+            m_String: Waypoint-B2
+            m_ID: 1579206614
+    - rid: 2333084009215295707
+      type: {class: GetBoolTrue, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333084009215295708
+      type: {class: GetBoolGlobalName, ns: GameCreator.Runtime.Variables, asm: GameCreator.Runtime.Core}
+      data:
+        m_Variable:
+          m_TypeID:
+            m_String: boolean
+          m_Variable: {fileID: 11400000, guid: 2da3cb17976e92f46a98b721b90aa3a9, type: 2}
+          m_Name:
+            m_String: Waypoint-B3
+            m_ID: 690485056
+    - rid: 2333084009215295709
+      type: {class: GetBoolTrue, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333084009215295710
+      type: {class: GetBoolGlobalName, ns: GameCreator.Runtime.Variables, asm: GameCreator.Runtime.Core}
+      data:
+        m_Variable:
+          m_TypeID:
+            m_String: boolean
+          m_Variable: {fileID: 11400000, guid: 2da3cb17976e92f46a98b721b90aa3a9, type: 2}
+          m_Name:
+            m_String: Waypoint-B4
+            m_ID: -1220320541
+    - rid: 2333084009215295711
+      type: {class: GetBoolTrue, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333084009215295715
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: Sei nella Foresta Punsqia (Strega).
+    - rid: 2333084009215295716
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: Sei a Dunwold Cross (Cavaliere di guardia).
+    - rid: 2333084009215295717
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: Sei nella Pianura di Fenwyc (Cavaliere errante).
+    - rid: 2333084009215295718
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: Sei al Villaggio di Larkspire (Lupo mannaro).
+    - rid: 2333084009215295730
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: Vai verso il Cimitero di Loxley.
+    - rid: 2333084009215295731
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: Vai verso la Brughiera di Aelric.
+    - rid: 2333084009215295732
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: Vai verso il Cimitero di Loxley.
+    - rid: 2333084009215295733
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: Vai verso Morrowsend Hollow.
+    - rid: 2333084009215295734
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: Vai verso la Brughiera di Aelric.
+    - rid: 2333084009215295735
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: Vai verso Morrowsend Hollow.
+    - rid: 2333084009215295736
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: Vai verso la Brughiera di Aelric.
+    - rid: 2333084009215295737
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: Vai verso il Cimitero di Loxley.
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
@@ -23725,6 +24305,8 @@ MonoBehaviour:
   m_Instructions:
     m_Instructions:
     - rid: 2333083905851916505
+    - rid: 2333084009215295759
+    - rid: 2333084009215295760
     - rid: 2333083974125748593
     - rid: 2333083996161835528
   m_TriggerEvent:
@@ -23809,6 +24391,46 @@ MonoBehaviour:
       type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
         m_GameObject: {fileID: 539626200}
+    - rid: 2333084009215295759
+      type: {class: InstructionLogicCallMethod, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Method:
+          m_PersistentCalls:
+            m_Calls:
+            - m_Target: {fileID: 2140077632}
+              m_TargetAssemblyTypeName: WeatherBridge, Assembly-CSharp
+              m_MethodName: SetWeather
+              m_Mode: 5
+              m_Arguments:
+                m_ObjectArgument: {fileID: 0}
+                m_ObjectArgumentAssemblyTypeName: 
+                m_IntArgument: 0
+                m_FloatArgument: 0
+                m_StringArgument: Ev-Sereno
+                m_BoolArgument: 0
+              m_CallState: 2
+    - rid: 2333084009215295760
+      type: {class: InstructionLogicCallMethod, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Method:
+          m_PersistentCalls:
+            m_Calls:
+            - m_Target: {fileID: 2140077632}
+              m_TargetAssemblyTypeName: WeatherBridge, Assembly-CSharp
+              m_MethodName: SetTimeOfDay
+              m_Mode: 5
+              m_Arguments:
+                m_ObjectArgument: {fileID: 0}
+                m_ObjectArgumentAssemblyTypeName: 
+                m_IntArgument: 0
+                m_FloatArgument: 0
+                m_StringArgument: tramonto
+                m_BoolArgument: 0
+              m_CallState: 2
 --- !u!65 &894280767
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -24483,7 +25105,8 @@ MonoBehaviour:
   m_Instructions:
     m_Instructions:
     - rid: 2333083905851916505
-    - rid: 2333083948721111294
+    - rid: 2333084009215295753
+    - rid: 2333084009215295754
     - rid: 2333083974125748575
     - rid: 2333083996161835522
   m_TriggerEvent:
@@ -24534,26 +25157,6 @@ MonoBehaviour:
       type: {class: GetStringString, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
         m_Value: Player
-    - rid: 2333083948721111294
-      type: {class: InstructionLogicCallMethod, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
-      data:
-        m_Breakpoint: 0
-        m_IsEnabled: 1
-        m_Method:
-          m_PersistentCalls:
-            m_Calls:
-            - m_Target: {fileID: 2140077632}
-              m_TargetAssemblyTypeName: WeatherBridge, Assembly-CSharp
-              m_MethodName: SetFog
-              m_Mode: 1
-              m_Arguments:
-                m_ObjectArgument: {fileID: 0}
-                m_ObjectArgumentAssemblyTypeName: 
-                m_IntArgument: 0
-                m_FloatArgument: 0
-                m_StringArgument: 
-                m_BoolArgument: 0
-              m_CallState: 2
     - rid: 2333083974125748575
       type: {class: InstructionLogicCheckConditions, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
       data:
@@ -24588,6 +25191,46 @@ MonoBehaviour:
       type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
         m_GameObject: {fileID: 539626200}
+    - rid: 2333084009215295753
+      type: {class: InstructionLogicCallMethod, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Method:
+          m_PersistentCalls:
+            m_Calls:
+            - m_Target: {fileID: 2140077632}
+              m_TargetAssemblyTypeName: WeatherBridge, Assembly-CSharp
+              m_MethodName: SetWeather
+              m_Mode: 5
+              m_Arguments:
+                m_ObjectArgument: {fileID: 0}
+                m_ObjectArgumentAssemblyTypeName: 
+                m_IntArgument: 0
+                m_FloatArgument: 0
+                m_StringArgument: Ev-Pioggia-Pesante
+                m_BoolArgument: 0
+              m_CallState: 2
+    - rid: 2333084009215295754
+      type: {class: InstructionLogicCallMethod, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Method:
+          m_PersistentCalls:
+            m_Calls:
+            - m_Target: {fileID: 2140077632}
+              m_TargetAssemblyTypeName: WeatherBridge, Assembly-CSharp
+              m_MethodName: SetTimeOfDay
+              m_Mode: 5
+              m_Arguments:
+                m_ObjectArgument: {fileID: 0}
+                m_ObjectArgumentAssemblyTypeName: 
+                m_IntArgument: 0
+                m_FloatArgument: 0
+                m_StringArgument: sera
+                m_BoolArgument: 0
+              m_CallState: 2
 --- !u!114 &950490187
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -25285,7 +25928,8 @@ MonoBehaviour:
   m_Instructions:
     m_Instructions:
     - rid: 2333083905851916505
-    - rid: 2333083948721111293
+    - rid: 2333084009215295751
+    - rid: 2333084009215295752
     - rid: 2333083974125748569
     - rid: 2333083996161835520
   m_TriggerEvent:
@@ -25336,26 +25980,6 @@ MonoBehaviour:
       type: {class: GetStringString, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
         m_Value: Player
-    - rid: 2333083948721111293
-      type: {class: InstructionLogicCallMethod, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
-      data:
-        m_Breakpoint: 0
-        m_IsEnabled: 1
-        m_Method:
-          m_PersistentCalls:
-            m_Calls:
-            - m_Target: {fileID: 2140077632}
-              m_TargetAssemblyTypeName: WeatherBridge, Assembly-CSharp
-              m_MethodName: SetRainy
-              m_Mode: 1
-              m_Arguments:
-                m_ObjectArgument: {fileID: 0}
-                m_ObjectArgumentAssemblyTypeName: 
-                m_IntArgument: 0
-                m_FloatArgument: 0
-                m_StringArgument: 
-                m_BoolArgument: 0
-              m_CallState: 2
     - rid: 2333083974125748569
       type: {class: InstructionLogicCheckConditions, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
       data:
@@ -25390,6 +26014,46 @@ MonoBehaviour:
       type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
         m_GameObject: {fileID: 539626200}
+    - rid: 2333084009215295751
+      type: {class: InstructionLogicCallMethod, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Method:
+          m_PersistentCalls:
+            m_Calls:
+            - m_Target: {fileID: 2140077632}
+              m_TargetAssemblyTypeName: WeatherBridge, Assembly-CSharp
+              m_MethodName: SetWeather
+              m_Mode: 5
+              m_Arguments:
+                m_ObjectArgument: {fileID: 0}
+                m_ObjectArgumentAssemblyTypeName: 
+                m_IntArgument: 0
+                m_FloatArgument: 0
+                m_StringArgument: Ev-Sereno
+                m_BoolArgument: 0
+              m_CallState: 2
+    - rid: 2333084009215295752
+      type: {class: InstructionLogicCallMethod, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Method:
+          m_PersistentCalls:
+            m_Calls:
+            - m_Target: {fileID: 2140077632}
+              m_TargetAssemblyTypeName: WeatherBridge, Assembly-CSharp
+              m_MethodName: SetTimeOfDay
+              m_Mode: 5
+              m_Arguments:
+                m_ObjectArgument: {fileID: 0}
+                m_ObjectArgumentAssemblyTypeName: 
+                m_IntArgument: 0
+                m_FloatArgument: 0
+                m_StringArgument: mezzogiorno
+                m_BoolArgument: 0
+              m_CallState: 2
 --- !u!114 &1070207354
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -26304,7 +26968,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083803249803390
+              rid: 2333084009215295721
           m_Values: []
         m_Audio:
           m_Property:
@@ -26353,11 +27017,6 @@ MonoBehaviour:
         m_Breakpoint: 0
         m_IsEnabled: 1
         m_Options: 0
-    - rid: 2333083803249803390
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: 'Vai verso il villaggio di Dunbrae. '
     - rid: 2333083803249803391
       type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data: 
@@ -26380,7 +27039,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083803249803396
+              rid: 2333084009215295742
           m_Values: []
         m_Audio:
           m_Property:
@@ -26429,11 +27088,6 @@ MonoBehaviour:
         m_Breakpoint: 0
         m_IsEnabled: 1
         m_Options: 0
-    - rid: 2333083803249803396
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: 'Vai verso la selva di Corvalen. '
     - rid: 2333083803249803397
       type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data: 
@@ -27718,7 +28372,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083996161835020
+              rid: 2333084009215295722
           m_Values: []
         m_Audio:
           m_Property:
@@ -27912,7 +28566,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083996161835021
+              rid: 2333084009215295743
           m_Values: []
         m_Audio:
           m_Property:
@@ -28569,7 +29223,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083996161835022
+              rid: 2333084009215295723
           m_Values: []
         m_Audio:
           m_Property:
@@ -28763,7 +29417,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083996161835023
+              rid: 2333084009215295744
           m_Values: []
         m_Audio:
           m_Property:
@@ -30121,7 +30775,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083996161835024
+              rid: 2333084009215295724
           m_Values: []
         m_Audio:
           m_Property:
@@ -30315,7 +30969,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083996161835025
+              rid: 2333084009215295745
           m_Values: []
         m_Audio:
           m_Property:
@@ -30509,7 +31163,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083996161835026
+              rid: 2333084009215295725
           m_Values: []
         m_Audio:
           m_Property:
@@ -30703,7 +31357,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083996161835027
+              rid: 2333084009215295746
           m_Values: []
         m_Audio:
           m_Property:
@@ -31528,7 +32182,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083996161835028
+              rid: 2333084009215295726
           m_Values: []
         m_Audio:
           m_Property:
@@ -31722,7 +32376,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083996161835029
+              rid: 2333084009215295747
           m_Values: []
         m_Audio:
           m_Property:
@@ -32617,7 +33271,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083996161835030
+              rid: 2333084009215295727
           m_Values: []
         m_Audio:
           m_Property:
@@ -32811,7 +33465,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083996161835031
+              rid: 2333084009215295748
           m_Values: []
         m_Audio:
           m_Property:
@@ -33472,7 +34126,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083996161835032
+              rid: 2333084009215295728
           m_Values: []
         m_Audio:
           m_Property:
@@ -33666,7 +34320,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083996161835033
+              rid: 2333084009215295749
           m_Values: []
         m_Audio:
           m_Property:
@@ -34490,7 +35144,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083996161835034
+              rid: 2333084009215295729
           m_Values: []
         m_Audio:
           m_Property:
@@ -34684,7 +35338,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083996161835035
+              rid: 2333084009215295750
           m_Values: []
         m_Audio:
           m_Property:
@@ -34979,86 +35633,6 @@ MonoBehaviour:
       type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
         m_Value: 2
-    - rid: 2333083996161835020
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: 'Vai verso il villaggio di Dunbrae. '
-    - rid: 2333083996161835021
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: 'Vai verso la selva di Corvalen. '
-    - rid: 2333083996161835022
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: 'Vai verso il villaggio di Dunbrae. '
-    - rid: 2333083996161835023
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: 'Vai verso la selva di Corvalen. '
-    - rid: 2333083996161835024
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: 'Vai verso il villaggio di Dunbrae. '
-    - rid: 2333083996161835025
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: 'Vai verso la selva di Corvalen. '
-    - rid: 2333083996161835026
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: 'Vai verso il villaggio di Dunbrae. '
-    - rid: 2333083996161835027
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: 'Vai verso la selva di Corvalen. '
-    - rid: 2333083996161835028
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: 'Vai verso il villaggio di Dunbrae. '
-    - rid: 2333083996161835029
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: 'Vai verso la selva di Corvalen. '
-    - rid: 2333083996161835030
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: 'Vai verso il villaggio di Dunbrae. '
-    - rid: 2333083996161835031
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: 'Vai verso la selva di Corvalen. '
-    - rid: 2333083996161835032
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: 'Vai verso il villaggio di Dunbrae. '
-    - rid: 2333083996161835033
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: 'Vai verso la selva di Corvalen. '
-    - rid: 2333083996161835034
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: 'Vai verso il villaggio di Dunbrae. '
-    - rid: 2333083996161835035
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: 'Vai verso la selva di Corvalen. '
     - rid: 2333083996161835346
       type: {class: Node, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
       data:
@@ -35864,6 +36438,96 @@ MonoBehaviour:
       type: {class: GetBoolValue, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
         m_Value: 0
+    - rid: 2333084009215295721
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: 'Vai verso la Strada commerciale di Tahlric. '
+    - rid: 2333084009215295722
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: 'Vai verso la Strada commerciale di Tahlric. '
+    - rid: 2333084009215295723
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: 'Vai verso la Strada commerciale di Tahlric. '
+    - rid: 2333084009215295724
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: 'Vai verso la Strada commerciale di Tahlric. '
+    - rid: 2333084009215295725
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: 'Vai verso la Strada commerciale di Tahlric. '
+    - rid: 2333084009215295726
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: 'Vai verso la Strada commerciale di Tahlric. '
+    - rid: 2333084009215295727
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: 'Vai verso la Strada commerciale di Tahlric. '
+    - rid: 2333084009215295728
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: 'Vai verso la Strada commerciale di Tahlric. '
+    - rid: 2333084009215295729
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: 'Vai verso la Strada commerciale di Tahlric. '
+    - rid: 2333084009215295742
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: 'Vai verso la Selva di Corvalen. '
+    - rid: 2333084009215295743
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: 'Vai verso la Selva di Corvalen. '
+    - rid: 2333084009215295744
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: 'Vai verso la Selva di Corvalen. '
+    - rid: 2333084009215295745
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: 'Vai verso la Selva di Corvalen. '
+    - rid: 2333084009215295746
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: 'Vai verso la Selva di Corvalen. '
+    - rid: 2333084009215295747
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: 'Vai verso la Selva di Corvalen. '
+    - rid: 2333084009215295748
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: 'Vai verso la Selva di Corvalen. '
+    - rid: 2333084009215295749
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: 'Vai verso la Selva di Corvalen. '
+    - rid: 2333084009215295750
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: 'Vai verso la Selva di Corvalen. '
 --- !u!1001 &1164757531
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -36282,7 +36946,7 @@ Transform:
   m_GameObject: {fileID: 1239803280}
   serializedVersion: 2
   m_LocalRotation: {x: 0.0000000037252899, y: -0, z: -0.0000000074505797, w: 1}
-  m_LocalPosition: {x: 0, y: 2.65, z: 0}
+  m_LocalPosition: {x: 0.08722875, y: 2.4935617, z: -0.78664017}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -36388,7 +37052,7 @@ MonoBehaviour:
       data:
         m_Dirty: 10152
         m_Data:
-          m_Keys: 2730cab0fd78042f49151bb2e0e4a3de0f7ae936479003dc7d197fd8cf6eda0fdc13984e2a9f0125d3e1d8ad94ebaed34203dcd57b72ee85405b66630916d1a9553c5f95fd41d63d68f99ab79835c8af366c30782e21e17b0fef093efb6f19a7604390f2b3cf5c5ddb86adee
+          m_Keys: 2730cab0fd78042f49151bb2e0e4a3de0f7ae936479003dc7d197fd8cf6eda0fdc13984e2a9f0125d3e1d8ad94ebaed34203dcd57b72ee85405b66630916d1a9553c5f95fd41d63d68f99ab79835c8af366c30782e21e17b0fef093efb6f19a7604390f2b3cf5c5ddb86adee25fcfc192c2d16d78e180046
           m_Values:
           - m_Id: -1328926681
             m_Value:
@@ -36471,14 +37135,23 @@ MonoBehaviour:
           - m_Id: -290617637
             m_Value:
               rid: 2333083971788997443
+          - m_Id: 436010021
+            m_Value:
+              rid: 2333084009215295642
+          - m_Id: -686412500
+            m_Value:
+              rid: 2333084009215295643
+          - m_Id: 1174411406
+            m_Value:
+              rid: 2333084009215295644
         m_Nodes:
-          m_Keys: 2730cab0fd78042f49151bb2e0e4a3de0f7ae936479003dc7d197fd8cf6eda0fdc13984e2a9f0125d3e1d8ad94ebaed34203dcd57b72ee85405b66630916d1a9553c5f95fd41d63d68f99ab79835c8af366c30782e21e17b0fef093efb6f19a7604390f2b3cf5c5ddb86adee
+          m_Keys: 2730cab0fd78042f49151bb2e0e4a3de0f7ae936479003dc7d197fd8cf6eda0fdc13984e2a9f0125d3e1d8ad94ebaed34203dcd57b72ee85405b66630916d1a9553c5f95fd41d63d68f99ab79835c8af366c30782e21e17b0fef093efb6f19a7604390f2b3cf5c5ddb86adee25fcfc192c2d16d78e180046
           m_Values:
           - m_Id: -1328926681
             m_Parent: 788822269
             m_Children: 
           - m_Id: 788822269
-            m_Parent: -1
+            m_Parent: 436010021
             m_Children: 2730cab049151bb2e0e4a3de0f7ae9362e21e17b
           - m_Id: -1306847927
             m_Parent: 788822269
@@ -36496,7 +37169,7 @@ MonoBehaviour:
             m_Parent: -1
             m_Children: 
           - m_Id: 265973455
-            m_Parent: -1
+            m_Parent: -686412500
             m_Children: dc13984e2a9f0125d3e1d8ad94ebaed3fb6f19a7
           - m_Id: 1318589404
             m_Parent: 265973455
@@ -36517,7 +37190,7 @@ MonoBehaviour:
             m_Parent: -1
             m_Children: 
           - m_Id: 1667652416
-            m_Parent: -1
+            m_Parent: 1174411406
             m_Children: 0916d1a9553c5f95fd41d63d68f99ab7b3cf5c5d
           - m_Id: -1445915127
             m_Parent: 1667652416
@@ -36555,7 +37228,16 @@ MonoBehaviour:
           - m_Id: -290617637
             m_Parent: -1
             m_Children: 
-        m_Roots: fd78042f0fef093e479003dc7d197fd8cf6eda0f604390f24203dcd57b72ee85405b6663db86adee9835c8af366c3078
+          - m_Id: 436010021
+            m_Parent: -1
+            m_Children: fd78042f
+          - m_Id: -686412500
+            m_Parent: -1
+            m_Children: cf6eda0f
+          - m_Id: 1174411406
+            m_Parent: -1
+            m_Children: 405b6663
+        m_Roots: 25fcfc190fef093e479003dc7d197fd82c2d16d7604390f24203dcd57b72ee858e180046db86adee9835c8af366c3078
         m_Roles:
         - m_Actor: {fileID: 11400000, guid: 44fbb2ff400014d33a4e050b60130097, type: 2}
           m_Target:
@@ -36631,7 +37313,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083948721111811
+              rid: 2333084009215295645
           m_Values: []
         m_Audio:
           m_Property:
@@ -36663,7 +37345,7 @@ MonoBehaviour:
           m_Property:
             rid: 2333083948721111814
         m_Tag:
-          m_String: C1
+          m_String: 
         m_Jump:
           m_Jump: 0
           m_JumpTo:
@@ -36937,7 +37619,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083948721111847
+              rid: 2333084009215295646
           m_Values: []
         m_Audio:
           m_Property:
@@ -36969,7 +37651,7 @@ MonoBehaviour:
           m_Property:
             rid: 2333083948721111850
         m_Tag:
-          m_String: C2
+          m_String: 
         m_Jump:
           m_Jump: 0
           m_JumpTo:
@@ -37294,7 +37976,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083948721111888
+              rid: 2333084009215295647
           m_Values: []
         m_Audio:
           m_Property:
@@ -37326,7 +38008,7 @@ MonoBehaviour:
           m_Property:
             rid: 2333083948721111891
         m_Tag:
-          m_String: C3
+          m_String: 
         m_Jump:
           m_Jump: 0
           m_JumpTo:
@@ -37690,11 +38372,6 @@ MonoBehaviour:
         m_CompareTo:
           m_Property:
             rid: 2333083948721111929
-    - rid: 2333083948721111811
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: Sei nella C1.
     - rid: 2333083948721111812
       type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data: 
@@ -37912,11 +38589,6 @@ MonoBehaviour:
         m_CompareTo:
           m_Property:
             rid: 2333083948721111942
-    - rid: 2333083948721111847
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: Sei nella C2.
     - rid: 2333083948721111848
       type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data: 
@@ -38156,11 +38828,6 @@ MonoBehaviour:
         m_CompareTo:
           m_Property:
             rid: 2333083948721111955
-    - rid: 2333083948721111888
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: Sei nella C3.
     - rid: 2333083948721111889
       type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data: 
@@ -41095,6 +41762,312 @@ MonoBehaviour:
     - rid: 2333083971948643303
       type: {class: GetBoolTrue, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data: 
+    - rid: 2333084009215295642
+      type: {class: Node, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_NodeType:
+          rid: 2333084009215295648
+        m_Conditions:
+          m_Conditions:
+            m_Conditions:
+            - rid: 2333084009215295649
+        m_Text:
+          m_Text:
+            m_Property:
+              rid: 2333084009215295712
+          m_Values: []
+        m_Audio:
+          m_Property:
+            rid: 2333084009215295651
+        m_Acting:
+          m_Portrait: 3
+          m_Actor: {fileID: 11400000, guid: 44fbb2ff400014d33a4e050b60130097, type: 2}
+          m_Expression: 0
+        m_Animation: {fileID: 0}
+        m_AnimationData:
+          m_AvatarMask: {fileID: 0}
+          m_BlendMode: 0
+          m_Delay: 0
+          m_Speed: 1
+          m_UseRootMotion: 0
+          m_TransitionIn: 0.1
+          m_TransitionOut: 0.1
+        m_Sequence:
+          m_Tracks:
+          - rid: 2333084009215295652
+        m_OnStart:
+          m_Instructions:
+            m_Instructions: []
+        m_OnFinish:
+          m_Instructions:
+            m_Instructions: []
+        m_Duration: 0
+        m_Timeout:
+          m_Property:
+            rid: 2333084009215295653
+        m_Tag:
+          m_String: C1
+        m_Jump:
+          m_Jump: 0
+          m_JumpTo:
+            m_String: 
+    - rid: 2333084009215295643
+      type: {class: Node, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_NodeType:
+          rid: 2333084009215295654
+        m_Conditions:
+          m_Conditions:
+            m_Conditions:
+            - rid: 2333084009215295655
+        m_Text:
+          m_Text:
+            m_Property:
+              rid: 2333084009215295713
+          m_Values: []
+        m_Audio:
+          m_Property:
+            rid: 2333084009215295657
+        m_Acting:
+          m_Portrait: 3
+          m_Actor: {fileID: 11400000, guid: 44fbb2ff400014d33a4e050b60130097, type: 2}
+          m_Expression: 0
+        m_Animation: {fileID: 0}
+        m_AnimationData:
+          m_AvatarMask: {fileID: 0}
+          m_BlendMode: 0
+          m_Delay: 0
+          m_Speed: 1
+          m_UseRootMotion: 0
+          m_TransitionIn: 0.1
+          m_TransitionOut: 0.1
+        m_Sequence:
+          m_Tracks:
+          - rid: 2333084009215295658
+        m_OnStart:
+          m_Instructions:
+            m_Instructions: []
+        m_OnFinish:
+          m_Instructions:
+            m_Instructions: []
+        m_Duration: 0
+        m_Timeout:
+          m_Property:
+            rid: 2333084009215295659
+        m_Tag:
+          m_String: C2
+        m_Jump:
+          m_Jump: 0
+          m_JumpTo:
+            m_String: 
+    - rid: 2333084009215295644
+      type: {class: Node, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_NodeType:
+          rid: 2333084009215295660
+        m_Conditions:
+          m_Conditions:
+            m_Conditions:
+            - rid: 2333084009215295661
+        m_Text:
+          m_Text:
+            m_Property:
+              rid: 2333084009215295714
+          m_Values: []
+        m_Audio:
+          m_Property:
+            rid: 2333084009215295663
+        m_Acting:
+          m_Portrait: 3
+          m_Actor: {fileID: 11400000, guid: 44fbb2ff400014d33a4e050b60130097, type: 2}
+          m_Expression: 0
+        m_Animation: {fileID: 0}
+        m_AnimationData:
+          m_AvatarMask: {fileID: 0}
+          m_BlendMode: 0
+          m_Delay: 0
+          m_Speed: 1
+          m_UseRootMotion: 0
+          m_TransitionIn: 0.1
+          m_TransitionOut: 0.1
+        m_Sequence:
+          m_Tracks:
+          - rid: 2333084009215295664
+        m_OnStart:
+          m_Instructions:
+            m_Instructions: []
+        m_OnFinish:
+          m_Instructions:
+            m_Instructions: []
+        m_Duration: 0
+        m_Timeout:
+          m_Property:
+            rid: 2333084009215295665
+        m_Tag:
+          m_String: C3
+        m_Jump:
+          m_Jump: 0
+          m_JumpTo:
+            m_String: 
+    - rid: 2333084009215295645
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: Che facciamo?
+    - rid: 2333084009215295646
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: Che facciamo?
+    - rid: 2333084009215295647
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: Che facciamo?
+    - rid: 2333084009215295648
+      type: {class: NodeTypeText, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Options: 0
+    - rid: 2333084009215295649
+      type: {class: ConditionMathCompareBooleans, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Sign: 1
+        m_Value:
+          m_Property:
+            rid: 2333084009215295666
+        m_Comparison: 0
+        m_CompareTo:
+          m_Property:
+            rid: 2333084009215295667
+    - rid: 2333084009215295651
+      type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333084009215295652
+      type: {class: TrackDefault, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Clips: []
+    - rid: 2333084009215295653
+      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: 3
+    - rid: 2333084009215295654
+      type: {class: NodeTypeText, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Options: 0
+    - rid: 2333084009215295655
+      type: {class: ConditionMathCompareBooleans, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Sign: 1
+        m_Value:
+          m_Property:
+            rid: 2333084009215295668
+        m_Comparison: 0
+        m_CompareTo:
+          m_Property:
+            rid: 2333084009215295669
+    - rid: 2333084009215295657
+      type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333084009215295658
+      type: {class: TrackDefault, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Clips: []
+    - rid: 2333084009215295659
+      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: 3
+    - rid: 2333084009215295660
+      type: {class: NodeTypeText, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Options: 0
+    - rid: 2333084009215295661
+      type: {class: ConditionMathCompareBooleans, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Sign: 1
+        m_Value:
+          m_Property:
+            rid: 2333084009215295670
+        m_Comparison: 0
+        m_CompareTo:
+          m_Property:
+            rid: 2333084009215295671
+    - rid: 2333084009215295663
+      type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333084009215295664
+      type: {class: TrackDefault, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Clips: []
+    - rid: 2333084009215295665
+      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: 3
+    - rid: 2333084009215295666
+      type: {class: GetBoolGlobalName, ns: GameCreator.Runtime.Variables, asm: GameCreator.Runtime.Core}
+      data:
+        m_Variable:
+          m_TypeID:
+            m_String: boolean
+          m_Variable: {fileID: 11400000, guid: 2da3cb17976e92f46a98b721b90aa3a9, type: 2}
+          m_Name:
+            m_String: Waypoint-C1
+            m_ID: -567105747
+    - rid: 2333084009215295667
+      type: {class: GetBoolTrue, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333084009215295668
+      type: {class: GetBoolGlobalName, ns: GameCreator.Runtime.Variables, asm: GameCreator.Runtime.Core}
+      data:
+        m_Variable:
+          m_TypeID:
+            m_String: boolean
+          m_Variable: {fileID: 11400000, guid: 2da3cb17976e92f46a98b721b90aa3a9, type: 2}
+          m_Name:
+            m_String: Waypoint-C2
+            m_ID: 1195112087
+    - rid: 2333084009215295669
+      type: {class: GetBoolTrue, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333084009215295670
+      type: {class: GetBoolGlobalName, ns: GameCreator.Runtime.Variables, asm: GameCreator.Runtime.Core}
+      data:
+        m_Variable:
+          m_TypeID:
+            m_String: boolean
+          m_Variable: {fileID: 11400000, guid: 2da3cb17976e92f46a98b721b90aa3a9, type: 2}
+          m_Name:
+            m_String: Waypoint-C3
+            m_ID: 809289217
+    - rid: 2333084009215295671
+      type: {class: GetBoolTrue, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333084009215295712
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: Sei al Cimitero di Loxley (Cavalieri passati).
+    - rid: 2333084009215295713
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: Sei a Morrowsend Hollow (Scacchi con la morte).
+    - rid: 2333084009215295714
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: Sei nella Brughiera di Aelric (Nebbia spettrale).
 --- !u!1 &1274591079
 GameObject:
   m_ObjectHideFlags: 0
@@ -41121,7 +42094,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 6.491112, y: 6.491112, z: 6.491112}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2126794786}
@@ -41333,9 +42306,9 @@ MonoBehaviour:
     - rid: 2333083803249803267
       type: {class: Content, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
       data:
-        m_Dirty: 60118
+        m_Dirty: 65181
         m_Data:
-          m_Keys: aaf8f7866272df4a524b17ab5e13d6d758233ef1b4b0564cfbb53254a86e3ef96b9a4174f699b9cabc37a5d5232b227df83c0b786ba64ef2fe390a2824b8f674f5fb9af3133185a570f6385b820418c150e084b2546c9ccc
+          m_Keys: aaf8f7866272df4a524b17ab5e13d6d758233ef1b4b0564cf699b9cabc37a5d5232b227df83c0b786ba64ef2fe390a2824b8f674f5fb9af3133185a570f6385b820418c150e084b2546c9ccc0d34d49a0979fe69a9ae99d13a054f6976d25d33
           m_Values:
           - m_Id: -2030569302
             m_Value:
@@ -41355,15 +42328,6 @@ MonoBehaviour:
           - m_Id: 1280749748
             m_Value:
               rid: 2333083971788996869
-          - m_Id: 1412609531
-            m_Value:
-              rid: 2333083971788996870
-          - m_Id: -113348952
-            m_Value:
-              rid: 2333083971788996871
-          - m_Id: 1950456427
-            m_Value:
-              rid: 2333083971788996872
           - m_Id: -893806090
             m_Value:
               rid: 2333083971788996873
@@ -41403,38 +42367,44 @@ MonoBehaviour:
           - m_Id: -862163884
             m_Value:
               rid: 2333083971948642764
+          - m_Id: -1697369075
+            m_Value:
+              rid: 2333084009215295568
+          - m_Id: 1778284809
+            m_Value:
+              rid: 2333084009215295579
+          - m_Id: -778457431
+            m_Value:
+              rid: 2333084009215295590
+          - m_Id: 1766786362
+            m_Value:
+              rid: 2333084009215295591
+          - m_Id: 861786742
+            m_Value:
+              rid: 2333084009215295592
         m_Nodes:
-          m_Keys: aaf8f7866272df4a524b17ab5e13d6d758233ef1b4b0564cfbb53254a86e3ef96b9a4174f699b9cabc37a5d5232b227df83c0b786ba64ef2fe390a2824b8f674f5fb9af3133185a570f6385b820418c150e084b2546c9ccc
+          m_Keys: aaf8f7866272df4a524b17ab5e13d6d758233ef1b4b0564cf699b9cabc37a5d5232b227df83c0b786ba64ef2fe390a2824b8f674f5fb9af3133185a570f6385b820418c150e084b2546c9ccc0d34d49a0979fe69a9ae99d13a054f6976d25d33
           m_Values:
           - m_Id: -2030569302
-            m_Parent: 1256157794
+            m_Parent: -1697369075
             m_Children: 
           - m_Id: 1256157794
             m_Parent: -1
-            m_Children: aaf8f786524b17ab5e13d6d758233ef170f6385b
+            m_Children: 0d34d49a
           - m_Id: -1424536750
-            m_Parent: 1256157794
+            m_Parent: -1697369075
             m_Children: 
           - m_Id: -673836194
-            m_Parent: 1256157794
+            m_Parent: -1697369075
             m_Children: 
           - m_Id: -247585960
-            m_Parent: 1256157794
+            m_Parent: -1697369075
             m_Children: 
           - m_Id: 1280749748
             m_Parent: -1
             m_Children: 
-          - m_Id: 1412609531
-            m_Parent: -1
-            m_Children: a86e3ef96b9a4174
-          - m_Id: -113348952
-            m_Parent: 1412609531
-            m_Children: 
-          - m_Id: 1950456427
-            m_Parent: 1412609531
-            m_Children: 
           - m_Id: -893806090
-            m_Parent: -1
+            m_Parent: 1778284809
             m_Children: bc37a5d5232b227df83c0b786ba64ef250e084b2
           - m_Id: -710592580
             m_Parent: -893806090
@@ -41461,7 +42431,7 @@ MonoBehaviour:
             m_Parent: 1962326052
             m_Children: 
           - m_Id: 1530459760
-            m_Parent: 1256157794
+            m_Parent: -1697369075
             m_Children: 
           - m_Id: -1055390590
             m_Parent: -1
@@ -41472,7 +42442,22 @@ MonoBehaviour:
           - m_Id: -862163884
             m_Parent: -1
             m_Children: 
-        m_Roots: 6272df4a820418c1b4b0564cfbb53254f699b9ca546c9cccfe390a2824b8f674
+          - m_Id: -1697369075
+            m_Parent: 1256157794
+            m_Children: aaf8f786524b17ab5e13d6d758233ef170f6385b
+          - m_Id: 1778284809
+            m_Parent: -1
+            m_Children: f699b9ca
+          - m_Id: -778457431
+            m_Parent: -1
+            m_Children: 3a054f6976d25d33
+          - m_Id: 1766786362
+            m_Parent: -778457431
+            m_Children: 
+          - m_Id: 861786742
+            m_Parent: -778457431
+            m_Children: 
+        m_Roots: 6272df4a820418c1b4b0564ca9ae99d10979fe69546c9cccfe390a2824b8f674
         m_Roles:
         - m_Actor: {fileID: 11400000, guid: 44fbb2ff400014d33a4e050b60130097, type: 2}
           m_Target:
@@ -41540,7 +42525,7 @@ MonoBehaviour:
       type: {class: Node, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
       data:
         m_NodeType:
-          rid: 2333083971788996887
+          rid: 2333084009215295578
         m_Conditions:
           m_Conditions:
             m_Conditions:
@@ -41548,7 +42533,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083971788996889
+              rid: 2333084009215295719
           m_Values: []
         m_Audio:
           m_Property:
@@ -41788,161 +42773,6 @@ MonoBehaviour:
           m_Jump: 0
           m_JumpTo:
             m_String: 
-    - rid: 2333083971788996870
-      type: {class: Node, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
-      data:
-        m_NodeType:
-          rid: 2333083971788996914
-        m_Conditions:
-          m_Conditions:
-            m_Conditions:
-            - rid: 2333083971788996915
-        m_Text:
-          m_Text:
-            m_Property:
-              rid: 2333083971788996916
-          m_Values: []
-        m_Audio:
-          m_Property:
-            rid: 2333083971788996917
-        m_Acting:
-          m_Portrait: 3
-          m_Actor: {fileID: 11400000, guid: 44fbb2ff400014d33a4e050b60130097, type: 2}
-          m_Expression: 0
-        m_Animation: {fileID: 0}
-        m_AnimationData:
-          m_AvatarMask: {fileID: 0}
-          m_BlendMode: 0
-          m_Delay: 0
-          m_Speed: 1
-          m_UseRootMotion: 0
-          m_TransitionIn: 0.1
-          m_TransitionOut: 0.1
-        m_Sequence:
-          m_Tracks:
-          - rid: 2333083971788996918
-        m_OnStart:
-          m_Instructions:
-            m_Instructions: []
-        m_OnFinish:
-          m_Instructions:
-            m_Instructions: []
-        m_Duration: 0
-        m_Timeout:
-          m_Property:
-            rid: 2333083971788996919
-        m_Tag:
-          m_String: 
-        m_Jump:
-          m_Jump: 0
-          m_JumpTo:
-            m_String: 
-    - rid: 2333083971788996871
-      type: {class: Node, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
-      data:
-        m_NodeType:
-          rid: 2333083971788996920
-        m_Conditions:
-          m_Conditions:
-            m_Conditions: []
-        m_Text:
-          m_Text:
-            m_Property:
-              rid: 2333083971788996921
-          m_Values: []
-        m_Audio:
-          m_Property:
-            rid: 2333083971788996922
-        m_Acting:
-          m_Portrait: 3
-          m_Actor: {fileID: 11400000, guid: 44fbb2ff400014d33a4e050b60130097, type: 2}
-          m_Expression: 0
-        m_Animation: {fileID: 0}
-        m_AnimationData:
-          m_AvatarMask: {fileID: 0}
-          m_BlendMode: 0
-          m_Delay: 0
-          m_Speed: 1
-          m_UseRootMotion: 0
-          m_TransitionIn: 0.1
-          m_TransitionOut: 0.1
-        m_Sequence:
-          m_Tracks:
-          - rid: 2333083971788996923
-        m_OnStart:
-          m_Instructions:
-            m_Instructions: []
-        m_OnFinish:
-          m_Instructions:
-            m_Instructions:
-            - rid: 2333083971948643139
-            - rid: 2333083971788996924
-            - rid: 2333083971948643140
-            - rid: 2333083971788996925
-            - rid: 2333083971788996926
-        m_Duration: 0
-        m_Timeout:
-          m_Property:
-            rid: 2333083971788996927
-        m_Tag:
-          m_String: 
-        m_Jump:
-          m_Jump: 1
-          m_JumpTo:
-            m_String: 
-    - rid: 2333083971788996872
-      type: {class: Node, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
-      data:
-        m_NodeType:
-          rid: 2333083971788996928
-        m_Conditions:
-          m_Conditions:
-            m_Conditions: []
-        m_Text:
-          m_Text:
-            m_Property:
-              rid: 2333083971788996929
-          m_Values: []
-        m_Audio:
-          m_Property:
-            rid: 2333083971788996930
-        m_Acting:
-          m_Portrait: 3
-          m_Actor: {fileID: 11400000, guid: 44fbb2ff400014d33a4e050b60130097, type: 2}
-          m_Expression: 0
-        m_Animation: {fileID: 0}
-        m_AnimationData:
-          m_AvatarMask: {fileID: 0}
-          m_BlendMode: 0
-          m_Delay: 0
-          m_Speed: 1
-          m_UseRootMotion: 0
-          m_TransitionIn: 0.1
-          m_TransitionOut: 0.1
-        m_Sequence:
-          m_Tracks:
-          - rid: 2333083971788996931
-        m_OnStart:
-          m_Instructions:
-            m_Instructions: []
-        m_OnFinish:
-          m_Instructions:
-            m_Instructions:
-            - rid: 2333083971948643141
-            - rid: 2333083971788996932
-            - rid: 2333083971948643142
-            - rid: 2333083971788996933
-            - rid: 2333083971788996934
-        m_Duration: 0
-        m_Timeout:
-          m_Property:
-            rid: 2333083971788996935
-        m_Tag:
-          m_String: 
-        m_Jump:
-          m_Jump: 1
-          m_JumpTo:
-            m_String: 
     - rid: 2333083971788996873
       type: {class: Node, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
       data:
@@ -41987,7 +42817,7 @@ MonoBehaviour:
           m_Property:
             rid: 2333083971788996941
         m_Tag:
-          m_String: A2
+          m_String: 
         m_Jump:
           m_Jump: 0
           m_JumpTo:
@@ -42306,7 +43136,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083971788996975
+              rid: 2333084009215295738
           m_Values: []
         m_Audio:
           m_Property:
@@ -42359,7 +43189,7 @@ MonoBehaviour:
         m_Text:
           m_Text:
             m_Property:
-              rid: 2333083971788996983
+              rid: 2333084009215295739
           m_Values: []
         m_Audio:
           m_Property:
@@ -42423,22 +43253,6 @@ MonoBehaviour:
       type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
         m_Value: 3
-    - rid: 2333083971788996887
-      type: {class: NodeTypeChoice, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
-      data:
-        m_Breakpoint: 0
-        m_IsEnabled: 1
-        m_Options: 1
-        m_HideUnavailable: 1
-        m_HideVisited: 0
-        m_SkipChoice: 0
-        m_ShuffleChoices: 0
-        m_TimedChoice:
-          m_TimedChoice: 0
-          m_Duration:
-            m_Property:
-              rid: 2333083971788996990
-          m_Timeout: 0
     - rid: 2333083971788996888
       type: {class: ConditionMathCompareBooleans, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
       data:
@@ -42452,11 +43266,6 @@ MonoBehaviour:
         m_CompareTo:
           m_Property:
             rid: 2333083971788996992
-    - rid: 2333083971788996889
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: Sei a Dunbrae.
     - rid: 2333083971788996890
       type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data: 
@@ -42569,177 +43378,6 @@ MonoBehaviour:
       type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
         m_Value: 3
-    - rid: 2333083971788996914
-      type: {class: NodeTypeChoice, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
-      data:
-        m_Breakpoint: 0
-        m_IsEnabled: 1
-        m_Options: 1
-        m_HideUnavailable: 1
-        m_HideVisited: 0
-        m_SkipChoice: 0
-        m_ShuffleChoices: 0
-        m_TimedChoice:
-          m_TimedChoice: 0
-          m_Duration:
-            m_Property:
-              rid: 2333083971788996995
-          m_Timeout: 0
-    - rid: 2333083971788996915
-      type: {class: ConditionMathCompareBooleans, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
-      data:
-        m_Breakpoint: 0
-        m_IsEnabled: 1
-        m_Sign: 1
-        m_Value:
-          m_Property:
-            rid: 2333083971788996996
-        m_Comparison: 0
-        m_CompareTo:
-          m_Property:
-            rid: 2333083971788996997
-    - rid: 2333083971788996916
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: Sei a Corvalen.
-    - rid: 2333083971788996917
-      type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data: 
-    - rid: 2333083971788996918
-      type: {class: TrackDefault, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
-      data:
-        m_Clips: []
-    - rid: 2333083971788996919
-      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Value: 3
-    - rid: 2333083971788996920
-      type: {class: NodeTypeText, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
-      data:
-        m_Breakpoint: 0
-        m_IsEnabled: 1
-        m_Options: 0
-    - rid: 2333083971788996921
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: Vai a B1.
-    - rid: 2333083971788996922
-      type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data: 
-    - rid: 2333083971788996923
-      type: {class: TrackDefault, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
-      data:
-        m_Clips: []
-    - rid: 2333083971788996924
-      type: {class: InstructionTransformChangePosition, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
-      data:
-        m_Breakpoint: 0
-        m_IsEnabled: 1
-        m_Transform:
-          m_Property:
-            rid: 2333083971788996998
-        m_Space: 0
-        m_Position:
-          m_Operation: 0
-          m_Value:
-            m_Property:
-              rid: 2333083971788996999
-        m_Transition:
-          m_Duration: 2
-          m_Easing: 3
-          m_Time: 0
-          m_WaitToComplete: 1
-    - rid: 2333083971788996925
-      type: {class: InstructionGameObjectSetActive, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
-      data:
-        m_Breakpoint: 0
-        m_IsEnabled: 1
-        m_GameObject:
-          m_Property:
-            rid: 2333083971788997000
-        m_Active:
-          m_Property:
-            rid: 2333083971788997001
-    - rid: 2333083971788996926
-      type: {class: InstructionGameObjectSetActive, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
-      data:
-        m_Breakpoint: 0
-        m_IsEnabled: 1
-        m_GameObject:
-          m_Property:
-            rid: 2333083971788997002
-        m_Active:
-          m_Property:
-            rid: 2333083971788997003
-    - rid: 2333083971788996927
-      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Value: 3
-    - rid: 2333083971788996928
-      type: {class: NodeTypeText, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
-      data:
-        m_Breakpoint: 0
-        m_IsEnabled: 1
-        m_Options: 0
-    - rid: 2333083971788996929
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: Vai a B2.
-    - rid: 2333083971788996930
-      type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data: 
-    - rid: 2333083971788996931
-      type: {class: TrackDefault, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
-      data:
-        m_Clips: []
-    - rid: 2333083971788996932
-      type: {class: InstructionTransformChangePosition, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
-      data:
-        m_Breakpoint: 0
-        m_IsEnabled: 1
-        m_Transform:
-          m_Property:
-            rid: 2333083971788997004
-        m_Space: 0
-        m_Position:
-          m_Operation: 0
-          m_Value:
-            m_Property:
-              rid: 2333083971788997005
-        m_Transition:
-          m_Duration: 2
-          m_Easing: 3
-          m_Time: 0
-          m_WaitToComplete: 1
-    - rid: 2333083971788996933
-      type: {class: InstructionGameObjectSetActive, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
-      data:
-        m_Breakpoint: 0
-        m_IsEnabled: 1
-        m_GameObject:
-          m_Property:
-            rid: 2333083971788997006
-        m_Active:
-          m_Property:
-            rid: 2333083971788997007
-    - rid: 2333083971788996934
-      type: {class: InstructionGameObjectSetActive, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
-      data:
-        m_Breakpoint: 0
-        m_IsEnabled: 1
-        m_GameObject:
-          m_Property:
-            rid: 2333083971788997008
-        m_Active:
-          m_Property:
-            rid: 2333083971788997009
-    - rid: 2333083971788996935
-      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Value: 3
     - rid: 2333083971788996936
       type: {class: NodeTypeChoice, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
       data:
@@ -42773,7 +43411,7 @@ MonoBehaviour:
       type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
         m_Text:
-          m_Text: Sei nella A2.
+          m_Text: Che facciamo?
     - rid: 2333083971788996939
       type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data: 
@@ -42959,11 +43597,6 @@ MonoBehaviour:
         m_Breakpoint: 0
         m_IsEnabled: 1
         m_Options: 0
-    - rid: 2333083971788996975
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: Vai a B3.
     - rid: 2333083971788996976
       type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data: 
@@ -43022,11 +43655,6 @@ MonoBehaviour:
         m_Breakpoint: 0
         m_IsEnabled: 1
         m_Options: 0
-    - rid: 2333083971788996983
-      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Text:
-          m_Text: Vai a B4.
     - rid: 2333083971788996984
       type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data: 
@@ -43079,10 +43707,6 @@ MonoBehaviour:
       type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
         m_Value: 3
-    - rid: 2333083971788996990
-      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Value: 10
     - rid: 2333083971788996991
       type: {class: GetBoolGlobalName, ns: GameCreator.Runtime.Variables, asm: GameCreator.Runtime.Core}
       data:
@@ -43109,79 +43733,6 @@ MonoBehaviour:
     - rid: 2333083971788996994
       type: {class: GetBoolTrue, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data: 
-    - rid: 2333083971788996995
-      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Value: 10
-    - rid: 2333083971788996996
-      type: {class: GetBoolGlobalName, ns: GameCreator.Runtime.Variables, asm: GameCreator.Runtime.Core}
-      data:
-        m_Variable:
-          m_TypeID:
-            m_String: boolean
-          m_Variable: {fileID: 11400000, guid: 2da3cb17976e92f46a98b721b90aa3a9, type: 2}
-          m_Name:
-            m_String: Waypoint-A1
-            m_ID: -335231569
-    - rid: 2333083971788996997
-      type: {class: GetBoolTrue, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data: 
-    - rid: 2333083971788996998
-      type: {class: GetGameObjectByTag, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Tag:
-          m_Property:
-            rid: 2333083971788997030
-    - rid: 2333083971788996999
-      type: {class: GetPositionGameObject, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_GameObject:
-          m_Property:
-            rid: 2333083971788997031
-    - rid: 2333083971788997000
-      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_GameObject: {fileID: 825824965}
-    - rid: 2333083971788997001
-      type: {class: GetBoolValue, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Value: 1
-    - rid: 2333083971788997002
-      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_GameObject: {fileID: 1379777304}
-    - rid: 2333083971788997003
-      type: {class: GetBoolValue, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Value: 0
-    - rid: 2333083971788997004
-      type: {class: GetGameObjectByTag, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Tag:
-          m_Property:
-            rid: 2333083971788997032
-    - rid: 2333083971788997005
-      type: {class: GetPositionGameObject, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_GameObject:
-          m_Property:
-            rid: 2333083971788997033
-    - rid: 2333083971788997006
-      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_GameObject: {fileID: 825824965}
-    - rid: 2333083971788997007
-      type: {class: GetBoolValue, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Value: 1
-    - rid: 2333083971788997008
-      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_GameObject: {fileID: 1379777304}
-    - rid: 2333083971788997009
-      type: {class: GetBoolValue, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Value: 0
     - rid: 2333083971788997010
       type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
@@ -43285,22 +43836,6 @@ MonoBehaviour:
       type: {class: GetBoolValue, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
         m_Value: 0
-    - rid: 2333083971788997030
-      type: {class: GetStringString, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Value: Player
-    - rid: 2333083971788997031
-      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_GameObject: {fileID: 495039752}
-    - rid: 2333083971788997032
-      type: {class: GetStringString, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_Value: Player
-    - rid: 2333083971788997033
-      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_GameObject: {fileID: 34550582}
     - rid: 2333083971788997034
       type: {class: GetStringString, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
@@ -44871,42 +45406,6 @@ MonoBehaviour:
       type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
         m_Value: 7
-    - rid: 2333083971948643139
-      type: {class: InstructionLogicRunActions, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
-      data:
-        m_Breakpoint: 0
-        m_IsEnabled: 1
-        m_Actions:
-          m_Property:
-            rid: 2333083971948643147
-        m_WaitToFinish: 0
-    - rid: 2333083971948643140
-      type: {class: InstructionLogicRunActions, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
-      data:
-        m_Breakpoint: 0
-        m_IsEnabled: 1
-        m_Actions:
-          m_Property:
-            rid: 2333083971948643148
-        m_WaitToFinish: 0
-    - rid: 2333083971948643141
-      type: {class: InstructionLogicRunActions, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
-      data:
-        m_Breakpoint: 0
-        m_IsEnabled: 1
-        m_Actions:
-          m_Property:
-            rid: 2333083971948643149
-        m_WaitToFinish: 0
-    - rid: 2333083971948643142
-      type: {class: InstructionLogicRunActions, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
-      data:
-        m_Breakpoint: 0
-        m_IsEnabled: 1
-        m_Actions:
-          m_Property:
-            rid: 2333083971948643150
-        m_WaitToFinish: 0
     - rid: 2333083971948643143
       type: {class: InstructionLogicRunActions, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
       data:
@@ -44943,22 +45442,6 @@ MonoBehaviour:
           m_Property:
             rid: 2333083971948643154
         m_WaitToFinish: 0
-    - rid: 2333083971948643147
-      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_GameObject: {fileID: 1360523644}
-    - rid: 2333083971948643148
-      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_GameObject: {fileID: 728615601}
-    - rid: 2333083971948643149
-      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_GameObject: {fileID: 1360523644}
-    - rid: 2333083971948643150
-      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
-      data:
-        m_GameObject: {fileID: 1375244028}
     - rid: 2333083971948643151
       type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
@@ -45027,6 +45510,702 @@ MonoBehaviour:
     - rid: 2333083971948643321
       type: {class: GetBoolTrue, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data: 
+    - rid: 2333084009215295568
+      type: {class: Node, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_NodeType:
+          rid: 2333084009215295569
+        m_Conditions:
+          m_Conditions:
+            m_Conditions:
+            - rid: 2333084009215295570
+        m_Text:
+          m_Text:
+            m_Property:
+              rid: 2333084009215295571
+          m_Values: []
+        m_Audio:
+          m_Property:
+            rid: 2333084009215295572
+        m_Acting:
+          m_Portrait: 3
+          m_Actor: {fileID: 11400000, guid: 44fbb2ff400014d33a4e050b60130097, type: 2}
+          m_Expression: 0
+        m_Animation: {fileID: 0}
+        m_AnimationData:
+          m_AvatarMask: {fileID: 0}
+          m_BlendMode: 0
+          m_Delay: 0
+          m_Speed: 1
+          m_UseRootMotion: 0
+          m_TransitionIn: 0.1
+          m_TransitionOut: 0.1
+        m_Sequence:
+          m_Tracks:
+          - rid: 2333084009215295573
+        m_OnStart:
+          m_Instructions:
+            m_Instructions: []
+        m_OnFinish:
+          m_Instructions:
+            m_Instructions: []
+        m_Duration: 0
+        m_Timeout:
+          m_Property:
+            rid: 2333084009215295574
+        m_Tag:
+          m_String: 
+        m_Jump:
+          m_Jump: 0
+          m_JumpTo:
+            m_String: 
+    - rid: 2333084009215295569
+      type: {class: NodeTypeChoice, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Options: 0
+        m_HideUnavailable: 0
+        m_HideVisited: 0
+        m_SkipChoice: 0
+        m_ShuffleChoices: 0
+        m_TimedChoice:
+          m_TimedChoice: 0
+          m_Duration:
+            m_Property:
+              rid: 2333084009215295575
+          m_Timeout: 0
+    - rid: 2333084009215295570
+      type: {class: ConditionMathCompareBooleans, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Sign: 1
+        m_Value:
+          m_Property:
+            rid: 2333084009215295576
+        m_Comparison: 0
+        m_CompareTo:
+          m_Property:
+            rid: 2333084009215295577
+    - rid: 2333084009215295571
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: Che facciamo?
+    - rid: 2333084009215295572
+      type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333084009215295573
+      type: {class: TrackDefault, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Clips: []
+    - rid: 2333084009215295574
+      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: 3
+    - rid: 2333084009215295575
+      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: 10
+    - rid: 2333084009215295576
+      type: {class: GetBoolGlobalName, ns: GameCreator.Runtime.Variables, asm: GameCreator.Runtime.Core}
+      data:
+        m_Variable:
+          m_TypeID:
+            m_String: boolean
+          m_Variable: {fileID: 11400000, guid: 2da3cb17976e92f46a98b721b90aa3a9, type: 2}
+          m_Name:
+            m_String: Waypoint-A1
+            m_ID: -335231569
+    - rid: 2333084009215295577
+      type: {class: GetBoolTrue, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333084009215295578
+      type: {class: NodeTypeText, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Options: 0
+    - rid: 2333084009215295579
+      type: {class: Node, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_NodeType:
+          rid: 2333084009215295589
+        m_Conditions:
+          m_Conditions:
+            m_Conditions:
+            - rid: 2333084009215295581
+        m_Text:
+          m_Text:
+            m_Property:
+              rid: 2333084009215295720
+          m_Values: []
+        m_Audio:
+          m_Property:
+            rid: 2333084009215295583
+        m_Acting:
+          m_Portrait: 3
+          m_Actor: {fileID: 11400000, guid: 44fbb2ff400014d33a4e050b60130097, type: 2}
+          m_Expression: 0
+        m_Animation: {fileID: 0}
+        m_AnimationData:
+          m_AvatarMask: {fileID: 0}
+          m_BlendMode: 0
+          m_Delay: 0
+          m_Speed: 1
+          m_UseRootMotion: 0
+          m_TransitionIn: 0.1
+          m_TransitionOut: 0.1
+        m_Sequence:
+          m_Tracks:
+          - rid: 2333084009215295584
+        m_OnStart:
+          m_Instructions:
+            m_Instructions: []
+        m_OnFinish:
+          m_Instructions:
+            m_Instructions: []
+        m_Duration: 0
+        m_Timeout:
+          m_Property:
+            rid: 2333084009215295585
+        m_Tag:
+          m_String: A2
+        m_Jump:
+          m_Jump: 0
+          m_JumpTo:
+            m_String: 
+    - rid: 2333084009215295581
+      type: {class: ConditionMathCompareBooleans, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Sign: 1
+        m_Value:
+          m_Property:
+            rid: 2333084009215295587
+        m_Comparison: 0
+        m_CompareTo:
+          m_Property:
+            rid: 2333084009215295588
+    - rid: 2333084009215295583
+      type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333084009215295584
+      type: {class: TrackDefault, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Clips: []
+    - rid: 2333084009215295585
+      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: 3
+    - rid: 2333084009215295587
+      type: {class: GetBoolGlobalName, ns: GameCreator.Runtime.Variables, asm: GameCreator.Runtime.Core}
+      data:
+        m_Variable:
+          m_TypeID:
+            m_String: boolean
+          m_Variable: {fileID: 11400000, guid: 2da3cb17976e92f46a98b721b90aa3a9, type: 2}
+          m_Name:
+            m_String: Waypoint-A2
+            m_ID: 1963824149
+    - rid: 2333084009215295588
+      type: {class: GetBoolTrue, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333084009215295589
+      type: {class: NodeTypeText, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Options: 0
+    - rid: 2333084009215295590
+      type: {class: Node, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_NodeType:
+          rid: 2333084009215295593
+        m_Conditions:
+          m_Conditions:
+            m_Conditions:
+            - rid: 2333084009215295594
+        m_Text:
+          m_Text:
+            m_Property:
+              rid: 2333084009215295595
+          m_Values: []
+        m_Audio:
+          m_Property:
+            rid: 2333084009215295596
+        m_Acting:
+          m_Portrait: 3
+          m_Actor: {fileID: 11400000, guid: 44fbb2ff400014d33a4e050b60130097, type: 2}
+          m_Expression: 0
+        m_Animation: {fileID: 0}
+        m_AnimationData:
+          m_AvatarMask: {fileID: 0}
+          m_BlendMode: 0
+          m_Delay: 0
+          m_Speed: 1
+          m_UseRootMotion: 0
+          m_TransitionIn: 0.1
+          m_TransitionOut: 0.1
+        m_Sequence:
+          m_Tracks:
+          - rid: 2333084009215295597
+        m_OnStart:
+          m_Instructions:
+            m_Instructions: []
+        m_OnFinish:
+          m_Instructions:
+            m_Instructions: []
+        m_Duration: 0
+        m_Timeout:
+          m_Property:
+            rid: 2333084009215295598
+        m_Tag:
+          m_String: 
+        m_Jump:
+          m_Jump: 0
+          m_JumpTo:
+            m_String: 
+    - rid: 2333084009215295591
+      type: {class: Node, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_NodeType:
+          rid: 2333084009215295599
+        m_Conditions:
+          m_Conditions:
+            m_Conditions: []
+        m_Text:
+          m_Text:
+            m_Property:
+              rid: 2333084009215295740
+          m_Values: []
+        m_Audio:
+          m_Property:
+            rid: 2333084009215295601
+        m_Acting:
+          m_Portrait: 3
+          m_Actor: {fileID: 11400000, guid: 44fbb2ff400014d33a4e050b60130097, type: 2}
+          m_Expression: 0
+        m_Animation: {fileID: 0}
+        m_AnimationData:
+          m_AvatarMask: {fileID: 0}
+          m_BlendMode: 0
+          m_Delay: 0
+          m_Speed: 1
+          m_UseRootMotion: 0
+          m_TransitionIn: 0.1
+          m_TransitionOut: 0.1
+        m_Sequence:
+          m_Tracks:
+          - rid: 2333084009215295602
+        m_OnStart:
+          m_Instructions:
+            m_Instructions: []
+        m_OnFinish:
+          m_Instructions:
+            m_Instructions:
+            - rid: 2333084009215295603
+            - rid: 2333084009215295604
+            - rid: 2333084009215295605
+            - rid: 2333084009215295606
+            - rid: 2333084009215295607
+        m_Duration: 0
+        m_Timeout:
+          m_Property:
+            rid: 2333084009215295608
+        m_Tag:
+          m_String: 
+        m_Jump:
+          m_Jump: 1
+          m_JumpTo:
+            m_String: 
+    - rid: 2333084009215295592
+      type: {class: Node, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_NodeType:
+          rid: 2333084009215295609
+        m_Conditions:
+          m_Conditions:
+            m_Conditions: []
+        m_Text:
+          m_Text:
+            m_Property:
+              rid: 2333084009215295741
+          m_Values: []
+        m_Audio:
+          m_Property:
+            rid: 2333084009215295611
+        m_Acting:
+          m_Portrait: 3
+          m_Actor: {fileID: 11400000, guid: 44fbb2ff400014d33a4e050b60130097, type: 2}
+          m_Expression: 0
+        m_Animation: {fileID: 0}
+        m_AnimationData:
+          m_AvatarMask: {fileID: 0}
+          m_BlendMode: 0
+          m_Delay: 0
+          m_Speed: 1
+          m_UseRootMotion: 0
+          m_TransitionIn: 0.1
+          m_TransitionOut: 0.1
+        m_Sequence:
+          m_Tracks:
+          - rid: 2333084009215295612
+        m_OnStart:
+          m_Instructions:
+            m_Instructions: []
+        m_OnFinish:
+          m_Instructions:
+            m_Instructions:
+            - rid: 2333084009215295613
+            - rid: 2333084009215295614
+            - rid: 2333084009215295615
+            - rid: 2333084009215295616
+            - rid: 2333084009215295617
+        m_Duration: 0
+        m_Timeout:
+          m_Property:
+            rid: 2333084009215295618
+        m_Tag:
+          m_String: 
+        m_Jump:
+          m_Jump: 1
+          m_JumpTo:
+            m_String: 
+    - rid: 2333084009215295593
+      type: {class: NodeTypeChoice, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Options: 1
+        m_HideUnavailable: 1
+        m_HideVisited: 0
+        m_SkipChoice: 0
+        m_ShuffleChoices: 0
+        m_TimedChoice:
+          m_TimedChoice: 0
+          m_Duration:
+            m_Property:
+              rid: 2333084009215295619
+          m_Timeout: 0
+    - rid: 2333084009215295594
+      type: {class: ConditionMathCompareBooleans, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Sign: 1
+        m_Value:
+          m_Property:
+            rid: 2333084009215295620
+        m_Comparison: 0
+        m_CompareTo:
+          m_Property:
+            rid: 2333084009215295621
+    - rid: 2333084009215295595
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: Dove vuoi andare?
+    - rid: 2333084009215295596
+      type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333084009215295597
+      type: {class: TrackDefault, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Clips: []
+    - rid: 2333084009215295598
+      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: 3
+    - rid: 2333084009215295599
+      type: {class: NodeTypeText, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Options: 0
+    - rid: 2333084009215295601
+      type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333084009215295602
+      type: {class: TrackDefault, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Clips: []
+    - rid: 2333084009215295603
+      type: {class: InstructionLogicRunActions, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Actions:
+          m_Property:
+            rid: 2333084009215295622
+        m_WaitToFinish: 0
+    - rid: 2333084009215295604
+      type: {class: InstructionTransformChangePosition, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Transform:
+          m_Property:
+            rid: 2333084009215295623
+        m_Space: 0
+        m_Position:
+          m_Operation: 0
+          m_Value:
+            m_Property:
+              rid: 2333084009215295624
+        m_Transition:
+          m_Duration: 2
+          m_Easing: 3
+          m_Time: 0
+          m_WaitToComplete: 1
+    - rid: 2333084009215295605
+      type: {class: InstructionLogicRunActions, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Actions:
+          m_Property:
+            rid: 2333084009215295625
+        m_WaitToFinish: 0
+    - rid: 2333084009215295606
+      type: {class: InstructionGameObjectSetActive, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_GameObject:
+          m_Property:
+            rid: 2333084009215295626
+        m_Active:
+          m_Property:
+            rid: 2333084009215295627
+    - rid: 2333084009215295607
+      type: {class: InstructionGameObjectSetActive, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_GameObject:
+          m_Property:
+            rid: 2333084009215295628
+        m_Active:
+          m_Property:
+            rid: 2333084009215295629
+    - rid: 2333084009215295608
+      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: 3
+    - rid: 2333084009215295609
+      type: {class: NodeTypeText, ns: GameCreator.Runtime.Dialogue, asm: GameCreator.Runtime.Dialogue}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Options: 0
+    - rid: 2333084009215295611
+      type: {class: GetAudioNone, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333084009215295612
+      type: {class: TrackDefault, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Clips: []
+    - rid: 2333084009215295613
+      type: {class: InstructionLogicRunActions, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Actions:
+          m_Property:
+            rid: 2333084009215295630
+        m_WaitToFinish: 0
+    - rid: 2333084009215295614
+      type: {class: InstructionTransformChangePosition, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Transform:
+          m_Property:
+            rid: 2333084009215295631
+        m_Space: 0
+        m_Position:
+          m_Operation: 0
+          m_Value:
+            m_Property:
+              rid: 2333084009215295632
+        m_Transition:
+          m_Duration: 2
+          m_Easing: 3
+          m_Time: 0
+          m_WaitToComplete: 1
+    - rid: 2333084009215295615
+      type: {class: InstructionLogicRunActions, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Actions:
+          m_Property:
+            rid: 2333084009215295633
+        m_WaitToFinish: 0
+    - rid: 2333084009215295616
+      type: {class: InstructionGameObjectSetActive, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_GameObject:
+          m_Property:
+            rid: 2333084009215295634
+        m_Active:
+          m_Property:
+            rid: 2333084009215295635
+    - rid: 2333084009215295617
+      type: {class: InstructionGameObjectSetActive, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_GameObject:
+          m_Property:
+            rid: 2333084009215295636
+        m_Active:
+          m_Property:
+            rid: 2333084009215295637
+    - rid: 2333084009215295618
+      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: 3
+    - rid: 2333084009215295619
+      type: {class: GetDecimalDecimal, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: 10
+    - rid: 2333084009215295620
+      type: {class: GetBoolGlobalName, ns: GameCreator.Runtime.Variables, asm: GameCreator.Runtime.Core}
+      data:
+        m_Variable:
+          m_TypeID:
+            m_String: boolean
+          m_Variable: {fileID: 11400000, guid: 2da3cb17976e92f46a98b721b90aa3a9, type: 2}
+          m_Name:
+            m_String: Waypoint-A1
+            m_ID: -335231569
+    - rid: 2333084009215295621
+      type: {class: GetBoolTrue, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data: 
+    - rid: 2333084009215295622
+      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_GameObject: {fileID: 1360523644}
+    - rid: 2333084009215295623
+      type: {class: GetGameObjectByTag, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Tag:
+          m_Property:
+            rid: 2333084009215295638
+    - rid: 2333084009215295624
+      type: {class: GetPositionGameObject, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_GameObject:
+          m_Property:
+            rid: 2333084009215295639
+    - rid: 2333084009215295625
+      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_GameObject: {fileID: 728615601}
+    - rid: 2333084009215295626
+      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_GameObject: {fileID: 825824965}
+    - rid: 2333084009215295627
+      type: {class: GetBoolValue, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: 1
+    - rid: 2333084009215295628
+      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_GameObject: {fileID: 1379777304}
+    - rid: 2333084009215295629
+      type: {class: GetBoolValue, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: 0
+    - rid: 2333084009215295630
+      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_GameObject: {fileID: 1360523644}
+    - rid: 2333084009215295631
+      type: {class: GetGameObjectByTag, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Tag:
+          m_Property:
+            rid: 2333084009215295640
+    - rid: 2333084009215295632
+      type: {class: GetPositionGameObject, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_GameObject:
+          m_Property:
+            rid: 2333084009215295641
+    - rid: 2333084009215295633
+      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_GameObject: {fileID: 1375244028}
+    - rid: 2333084009215295634
+      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_GameObject: {fileID: 825824965}
+    - rid: 2333084009215295635
+      type: {class: GetBoolValue, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: 1
+    - rid: 2333084009215295636
+      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_GameObject: {fileID: 1379777304}
+    - rid: 2333084009215295637
+      type: {class: GetBoolValue, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: 0
+    - rid: 2333084009215295638
+      type: {class: GetStringString, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: Player
+    - rid: 2333084009215295639
+      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_GameObject: {fileID: 495039752}
+    - rid: 2333084009215295640
+      type: {class: GetStringString, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Value: Player
+    - rid: 2333084009215295641
+      type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_GameObject: {fileID: 34550582}
+    - rid: 2333084009215295719
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: Sei sulla Strada commerciale di Tahlric (Mercante pedante).
+    - rid: 2333084009215295720
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: Sei nella Selva di Corvalen (Ammazzatoio).
+    - rid: 2333084009215295738
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: Vai verso la Pianura di Fenwyc.
+    - rid: 2333084009215295739
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: Vai verso il Villaggio di Larkspire.
+    - rid: 2333084009215295740
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: Vai verso la Foresta Punsqia.
+    - rid: 2333084009215295741
+      type: {class: GetStringTextArea, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
+      data:
+        m_Text:
+          m_Text: Vai verso Dunwold Cross.
 --- !u!4 &1379777306
 Transform:
   m_ObjectHideFlags: 0
@@ -46415,6 +47594,8 @@ MonoBehaviour:
   m_Instructions:
     m_Instructions:
     - rid: 2333083905851916505
+    - rid: 2333084009215295763
+    - rid: 2333084009215295764
     - rid: 2333083974125748605
     - rid: 2333083996161835532
   m_TriggerEvent:
@@ -46499,6 +47680,46 @@ MonoBehaviour:
       type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
         m_GameObject: {fileID: 539626200}
+    - rid: 2333084009215295763
+      type: {class: InstructionLogicCallMethod, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Method:
+          m_PersistentCalls:
+            m_Calls:
+            - m_Target: {fileID: 2140077632}
+              m_TargetAssemblyTypeName: WeatherBridge, Assembly-CSharp
+              m_MethodName: SetWeather
+              m_Mode: 5
+              m_Arguments:
+                m_ObjectArgument: {fileID: 0}
+                m_ObjectArgumentAssemblyTypeName: 
+                m_IntArgument: 0
+                m_FloatArgument: 0
+                m_StringArgument: Ev-Sereno
+                m_BoolArgument: 0
+              m_CallState: 2
+    - rid: 2333084009215295764
+      type: {class: InstructionLogicCallMethod, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Method:
+          m_PersistentCalls:
+            m_Calls:
+            - m_Target: {fileID: 2140077632}
+              m_TargetAssemblyTypeName: WeatherBridge, Assembly-CSharp
+              m_MethodName: SetTimeOfDay
+              m_Mode: 5
+              m_Arguments:
+                m_ObjectArgument: {fileID: 0}
+                m_ObjectArgumentAssemblyTypeName: 
+                m_IntArgument: 0
+                m_FloatArgument: 0
+                m_StringArgument: tramonto
+                m_BoolArgument: 0
+              m_CallState: 2
 --- !u!65 &1773066220
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -46992,6 +48213,8 @@ MonoBehaviour:
   m_Instructions:
     m_Instructions:
     - rid: 2333083905851916505
+    - rid: 2333084009215295761
+    - rid: 2333084009215295762
     - rid: 2333083974125748599
     - rid: 2333083996161835530
   m_TriggerEvent:
@@ -47076,6 +48299,46 @@ MonoBehaviour:
       type: {class: GetGameObjectInstance, ns: GameCreator.Runtime.Common, asm: GameCreator.Runtime.Core}
       data:
         m_GameObject: {fileID: 539626200}
+    - rid: 2333084009215295761
+      type: {class: InstructionLogicCallMethod, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Method:
+          m_PersistentCalls:
+            m_Calls:
+            - m_Target: {fileID: 2140077632}
+              m_TargetAssemblyTypeName: WeatherBridge, Assembly-CSharp
+              m_MethodName: SetWeather
+              m_Mode: 5
+              m_Arguments:
+                m_ObjectArgument: {fileID: 0}
+                m_ObjectArgumentAssemblyTypeName: 
+                m_IntArgument: 0
+                m_FloatArgument: 0
+                m_StringArgument: Ev-Nebbia
+                m_BoolArgument: 0
+              m_CallState: 2
+    - rid: 2333084009215295762
+      type: {class: InstructionLogicCallMethod, ns: GameCreator.Runtime.VisualScripting, asm: GameCreator.Runtime.Core}
+      data:
+        m_Breakpoint: 0
+        m_IsEnabled: 1
+        m_Method:
+          m_PersistentCalls:
+            m_Calls:
+            - m_Target: {fileID: 2140077632}
+              m_TargetAssemblyTypeName: WeatherBridge, Assembly-CSharp
+              m_MethodName: SetTimeOfDay
+              m_Mode: 5
+              m_Arguments:
+                m_ObjectArgument: {fileID: 0}
+                m_ObjectArgumentAssemblyTypeName: 
+                m_IntArgument: 0
+                m_FloatArgument: 0
+                m_StringArgument: sera
+                m_BoolArgument: 0
+              m_CallState: 2
 --- !u!65 &1865156701
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -58435,31 +59698,37 @@ MonoBehaviour:
   weathers:
   - id: Ev-Sereno
     profile: {fileID: 11400000, guid: fb98d4c3fedbfa54aae44422f885b564, type: 2}
-    transition: 8
+    transition: 4
   - id: Ev-Nuvoloso
     profile: {fileID: 11400000, guid: b359e114894415748891464284ee853b, type: 2}
-    transition: 10
+    transition: 4
   - id: Ev-Pioggia-Leggera
     profile: {fileID: 11400000, guid: 59d63d662fea4054eb8116621794aee3, type: 2}
-    transition: 8
+    transition: 4
   - id: Ev-Pioggia-Pesante
     profile: {fileID: 11400000, guid: d4cb14b18cafbff40876abaffb91a960, type: 2}
-    transition: 8
+    transition: 4
   - id: Ev-Temporale-Pesante
     profile: {fileID: 11400000, guid: accc3010ce9c96d48b50243cff18fcff, type: 2}
-    transition: 6
+    transition: 4
   - id: Ev-Neve-Leggera
     profile: {fileID: 11400000, guid: a85edd146ba55f347ad552d3421152ab, type: 2}
-    transition: 10
+    transition: 4
   - id: Ev-Neve-Pesante
     profile: {fileID: 11400000, guid: 2350b0e36d62f5047be8843094627c12, type: 2}
-    transition: 10
+    transition: 4
   - id: Ev-Nebbia-Leggera
     profile: {fileID: 11400000, guid: 00b38810a59479c4dbef7a454106a4b5, type: 2}
-    transition: 12
+    transition: 4
   - id: Ev-Nebbia-Pesante
     profile: {fileID: 11400000, guid: d2cc578653397694188d20cdead39563, type: 2}
-    transition: 12
+    transition: 4
+  - id: Ev-Nebbia
+    profile: {fileID: 11400000, guid: 0545d534c431c0d4f81aeb902d9b7f68, type: 2}
+    transition: 4
+  - id: Ev-Nebbia-Pesante-Azzurra
+    profile: {fileID: 11400000, guid: 884820fe13047bd43a7deb3160c5a08b, type: 2}
+    transition: 4
   times:
   - id: alba
     anchor: 1
@@ -58480,6 +59749,18 @@ MonoBehaviour:
   - id: notte
     anchor: 0
     hour: 23
+    transition: 10
+  - id: mezzogiorno
+    anchor: 0
+    hour: 12
+    transition: 10
+  - id: giorno
+    anchor: 0
+    hour: 14
+    transition: 10
+  - id: sera
+    anchor: 2
+    hour: 1
     transition: 10
   startWeather: Ev-Sereno
   tiltDegrees: -5

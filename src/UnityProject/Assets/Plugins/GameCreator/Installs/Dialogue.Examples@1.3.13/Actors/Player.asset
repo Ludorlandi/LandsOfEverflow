@@ -24,7 +24,7 @@ MonoBehaviour:
     - rid: 4340017021666459820
   m_Typewriter:
     m_UseTypewriter: 1
-    m_Frequency: 15
+    m_Frequency: 30
     m_Gibberish:
       m_Property:
         rid: 2333083803249803408
